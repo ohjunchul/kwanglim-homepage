@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:57:36.926Z",
+  "generatedAt": "2026-12-18T09:02:58.031Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -39,6 +39,18 @@
     }
   ],
   "items": [
+    {
+      "id": "dezeen-cdcd930cff62",
+      "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "excerpt": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms.",
+      "tags": [
+        "Architecture"
+      ]
+    },
     {
       "id": "aecmag-fc4fd3e22ec9",
       "title": "Which workstation is right for your AEC workflow?",
@@ -257,18 +269,6 @@
       "url": "https://www.designboom.com/design/decadent-art-reclining-furniture-seating-leisure/",
       "publishedAt": "2026-12-17T11:50:24.000Z",
       "excerpt": "a history of reclining furniture explores how design gives us permission to indulge, get comfortable, and linger together.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-9ba577bbd2b0",
-      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-      "publishedAt": "2026-12-17T11:30:00.000Z",
-      "excerpt": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it…",
       "tags": [
         "Architecture"
       ]
