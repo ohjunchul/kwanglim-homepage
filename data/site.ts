@@ -1,9 +1,15 @@
 // 광림건축사사무소 홈페이지 — 사이트 데이터 (프로젝트·분야·공정·연락처).
 // 공개용: 개인 연락처·상세 필지번호는 일반 안내로만 표기합니다.
 
+// 정적 이미지 경로 — GitHub Pages 프로젝트 페이지(basePath)에서도 동작하도록 접두사를 붙인다.
+const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+export const asset = (file: string) => `${BASE_PATH}/images/${file}`;
+
+export const heroImage = "hero-jeju.png";
+export const labImage = "lab-atelier.png";
+
 export type Project = {
   id: string;
-  plate: "P1" | "P2" | "P3" | "P4" | "P5";
   name: string;
   desc: string;
   field: string;
@@ -13,6 +19,8 @@ export type Project = {
   meta: string;
   body: string;
   spec: string[][];
+  img: string;
+  imgAlt: string;
 };
 
 export type Discipline = { en: string; ko: string; body: string };
@@ -25,7 +33,8 @@ export const heroLines: string[] = ["광림건축사사무소는 제주에서", 
 export const projects: Project[] = [
   {
     id: "w1",
-    plate: "P1",
+    img: "project-doryeon.png",
+    imgAlt: "제주 돌담과 마당을 품은 2층 모던 단독주택",
     name: "도련일동 단독주택",
     desc: "설계부터 사용승인까지 직접 수행",
     field: "Architecture, Residential",
@@ -43,7 +52,8 @@ export const projects: Project[] = [
   },
   {
     id: "w2",
-    plate: "P2",
+    img: "project-seoho.png",
+    imgAlt: "수평 처마와 목재 루버, 중정을 품은 제주 다세대주택",
     name: "서호동 다세대주택",
     desc: "세 필지에 걸친 3개동 도시형 생활주택",
     field: "Architecture, Multi-Family Housing",
@@ -62,7 +72,8 @@ export const projects: Project[] = [
   },
   {
     id: "w3",
-    plate: "P3",
+    img: "hero-jeju.png",
+    imgAlt: "현무암과 노출 콘크리트, 황혼의 간접 조명이 어우러진 제주 주택",
     name: "동홍동 다세대주택",
     desc: "세대 구성과 주차를 함께 검토한 신축 설계",
     field: "Architecture, Multi-Family Housing",
@@ -80,7 +91,8 @@ export const projects: Project[] = [
   },
   {
     id: "w4",
-    plate: "P4",
+    img: "project-cheongdam.png",
+    imgAlt: "구조가 드러난 미니멀 근린생활시설 1층 로비와 파사드",
     name: "청담동 근린·주거 리모델링",
     desc: "기존 구조를 BIM 모델로 옮겨 가능 범위를 확인",
     field: "Architecture, Renovation",
@@ -98,7 +110,8 @@ export const projects: Project[] = [
   },
   {
     id: "w5",
-    plate: "P5",
+    img: "lab-atelier.png",
+    imgAlt: "우드 테이블 위 1:50 백색 건축 모형과 도면, 노트북이 놓인 제주 스튜디오",
     name: "Rhino 9 · Grasshopper 세미나",
     desc: "건축사 대상 실무 세미나와 설계 자동화 연구",
     field: "Computational Design, Research",
@@ -164,7 +177,7 @@ export const statuses: [string, string][] = [
   ["연구", "연구"],
 ];
 
-export const process: [string, string, string][] = [
+export const processSteps: [string, string, string][] = [
   ["01", "상담 · 현황 분석", "대지와 건축 유형, 예산과 일정을 확인하고 법규·인허가 조건을 정리합니다."],
   ["02", "계획 설계", "배치와 규모, 평면 구성을 대안으로 비교하고 방향을 확정합니다."],
   ["03", "인허가 · 건축신고", "건축허가·신고 도서를 작성하고 관련 부서 협의를 진행합니다."],
@@ -194,8 +207,8 @@ export const menu: [string, string, string][] = [
   ["#projects", "Projects", "프로젝트"],
   ["#disciplines", "Disciplines", "분야"],
   ["#lab", "BIM & AI Lab", "연구"],
-  ["#insights", "Insights", "인사이트"],
   ["#studio", "Studio", "사무소"],
+  ["#insights", "Insights", "인사이트"],
   ["#contact", "Contact", "문의"],
 ];
 

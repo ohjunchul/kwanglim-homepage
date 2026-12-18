@@ -1,20 +1,19 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { plates } from "./Plates";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Insights from "./Insights";
 import {
-  band,
-  bandStart,
+  asset,
   byId,
   contact,
   disciplines,
   fields,
-  heroLines,
+  heroImage,
   lab,
+  labImage,
   menu,
   practice,
-  process,
+  processSteps,
   projects,
   statuses,
   type Project,
@@ -22,7 +21,7 @@ import {
 
 const CHEV = (
   <svg className="filter-chev" viewBox="0 0 9 6" aria-hidden="true">
-    <path d="M0 0.6 L4.5 5 L9 0.6" />
+    <path d="M0 0.6 L4.5 5 L9 0.6" fill="none" stroke="currentColor" strokeWidth="1" />
   </svg>
 );
 
@@ -32,42 +31,27 @@ const X_ICON = (
   </svg>
 );
 
-const RIDGE = (
-  <svg className="ridge" viewBox="0 0 26 16" aria-hidden="true">
-    <path d="M0.5 15 L4.4 8.4 L7.6 11.2 L11.8 3.2 L15.6 9.2 L18.4 6.4 L22.2 12 L25.5 8.6" />
-  </svg>
-);
-
-const ARROW_L = (
-  <svg viewBox="0 0 22 10" aria-hidden="true">
-    <path d="M22 5 L1 5 M6 1 L1 5 L6 9" />
-  </svg>
-);
-
-const ARROW_R = (
-  <svg viewBox="0 0 22 10" aria-hidden="true">
-    <path d="M0 5 L21 5 M16 1 L21 5 L16 9" />
-  </svg>
-);
-
 const pad2 = (n: number) => ("0" + n).slice(-2);
+
+const capabilities: [string, string, string][] = [
+  ["Design", "설계 · 인허가 · 감리", "계획설계부터 사용승인까지 사무소에서 직접 수행합니다."],
+  ["Technology", "Rhino 9 · Grasshopper · BIM", "형태와 규칙을 모델에서 먼저 검토합니다."],
+  ["Place", "Jeju — 제주", "제주시와 서귀포시의 대지 조건과 조례를 먼저 읽습니다."],
+];
 
 export default function Site() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [active, setActive] = useState(bandStart);
-  const [openDisc, setOpenDisc] = useState<number | null>(null);
+  const [openDisc, setOpenDisc] = useState<number | null>(0);
   const [fDisc, setFDisc] = useState("all");
   const [fStatus, setFStatus] = useState("all");
   const [modalId, setModalId] = useState<string | null>(null);
 
-  const bandRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
 
-  /* ---------- header ---------- */
+  /* ---------- header state ---------- */
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => setScrolled(window.scrollY > 40);
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
@@ -82,66 +66,40 @@ export default function Site() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
-      if (modalId) setModalId(null);
-      else if (menuOpen) setMenuOpen(false);
+      if (modalId) {
+        setModalId(null);
+        openerRef.current?.focus();
+      } else if (menuOpen) {
+        setMenuOpen(false);
+      }
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [menuOpen, modalId]);
 
-  /* ---------- band centering ---------- */
-  const center = useCallback((index: number, animate = true) => {
-    const track = trackRef.current;
-    const container = bandRef.current;
-    if (!track || !container) return;
-    const cs = getComputedStyle(document.documentElement);
-    const side = parseFloat(cs.getPropertyValue("--slide-side")) || 327;
-    const act = parseFloat(cs.getPropertyValue("--slide-active")) || 520;
-    const shift = container.clientWidth / 2 - (index * side + act / 2);
-    if (!animate) track.style.transition = "none";
-    track.style.transform = `translateX(${shift}px)`;
-    if (!animate) {
-      void track.offsetWidth;
-      track.style.transition = "";
+  /* ---------- scroll reveal ---------- */
+  useEffect(() => {
+    document.body.classList.add("has-js");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const els = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]:not(.is-in)"));
+    if (!("IntersectionObserver" in window)) {
+      els.forEach((el) => el.classList.add("is-in"));
+      return;
     }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -6% 0px" },
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
   }, []);
-
-  useEffect(() => {
-    center(active, false);
-  }, [active, center]);
-
-  useEffect(() => {
-    const onResize = () => center(active, false);
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, [active, center]);
-
-  /* ---------- modal helpers ---------- */
-  const modalProject: Project | null = modalId ? byId(modalId) : null;
-  const modalIndex = modalProject ? projects.findIndex((p) => p.id === modalProject.id) : -1;
-
-  const openModal = (id: string, from: HTMLElement | null) => {
-    openerRef.current = from;
-    setModalId(id);
-    const modal = document.getElementById("modal");
-    if (modal) modal.scrollTop = 0;
-    requestAnimationFrame(() => {
-      (document.querySelector("[data-close]") as HTMLElement | null)?.focus();
-    });
-  };
-
-  const closeModal = () => {
-    setModalId(null);
-    openerRef.current?.focus();
-  };
-
-  const stepModal = (step: number) => {
-    if (modalIndex < 0) return;
-    const next = (modalIndex + step + projects.length) % projects.length;
-    setModalId(projects[next].id);
-    const modal = document.getElementById("modal");
-    if (modal) modal.scrollTop = 0;
-  };
 
   /* ---------- filters ---------- */
   const visible = useMemo(
@@ -161,13 +119,48 @@ export default function Site() {
     return parts.length ? parts.join(" · ") : "All projects";
   }, [fDisc, fStatus]);
 
-  const slides = band.map((id) => byId(id));
+  /* ---------- modal helpers ---------- */
+  const modalProject: Project | null = modalId ? byId(modalId) : null;
+  const modalIndex = modalProject ? projects.findIndex((p) => p.id === modalProject.id) : -1;
+
+  const openModal = (id: string, from: HTMLElement | null) => {
+    openerRef.current = from;
+    setModalId(id);
+    requestAnimationFrame(() => {
+      (document.querySelector("[data-close]") as HTMLElement | null)?.focus();
+    });
+  };
+
+  const closeModal = () => {
+    setModalId(null);
+    openerRef.current?.focus();
+  };
+
+  const stepModal = (step: number) => {
+    if (modalIndex < 0) return;
+    const next = (modalIndex + step + projects.length) % projects.length;
+    setModalId(projects[next].id);
+    const panel = document.querySelector(".drawer-panel");
+    if (panel) panel.scrollTop = 0;
+  };
+
+  const regNo = "제주특별자치도-건축사 사무소-1134";
 
   return (
     <>
       <header className={"site-head" + (scrolled ? " is-scrolled" : "")} id="head">
         <div className="head-inner">
-          <a className="wordmark" href="#top">광림건축사사무소</a>
+          <a className="wordmark" href="#top" aria-label="광림건축사사무소 — 맨 위로">
+            <span className="wordmark-en">Kwanglim</span>
+            <span className="wordmark-ko">광림건축사사무소</span>
+          </a>
+          <nav className="head-nav" aria-label="섹션 바로가기">
+            {menu.map(([href, en]) => (
+              <a key={href} href={href}>
+                {en}
+              </a>
+            ))}
+          </nav>
           <button
             className="menu-btn"
             type="button"
@@ -175,9 +168,12 @@ export default function Site() {
             aria-controls="menu"
             onClick={() => setMenuOpen(true)}
           >
-            Menu
+            <span>Menu</span>
+            <span className="menu-ico" aria-hidden="true">
+              <i />
+              <i />
+            </span>
           </button>
-          {RIDGE}
         </div>
       </header>
 
@@ -190,87 +186,243 @@ export default function Site() {
         aria-hidden={!menuOpen}
       >
         <div className="menu-head">
-          <span className="wordmark">광림건축사사무소</span>
+          <span className="wordmark">
+            <span className="wordmark-en">Kwanglim</span>
+            <span className="wordmark-ko">광림건축사사무소</span>
+          </span>
           <button className="close-btn" type="button" onClick={() => setMenuOpen(false)}>
             Close {X_ICON}
           </button>
         </div>
         <div className="menu-body">
           <nav className="menu-list" aria-label="주요 메뉴">
-            {menu.map(([href, en, ko]) => (
+            {menu.map(([href, en, ko], i) => (
               <a className="menu-link" key={href} href={href} onClick={() => setMenuOpen(false)}>
-                {en}
+                <span className="menu-idx">{pad2(i + 1)}</span>
+                <span className="menu-en">{en}</span>
                 <small>{ko}</small>
               </a>
             ))}
           </nav>
           <div className="menu-foot">
-            <span>광림건축사사무소</span>
+            <span className="overline">Kwanglim Architects — Jeju</span>
+            <span>{regNo}</span>
             <span>제주특별자치도 제주시 · 서귀포시</span>
-            <span>제주특별자치도-건축사 사무소-1134</span>
+            <span>단독주택 · 공동주거 · 근린시설</span>
           </div>
         </div>
       </div>
 
       <main id="main">
-        <section className="hero" id="top">
-          <div className="wrap">
-            <h1 className="hero-h">
-              {heroLines.map((line, i) => (
-                <span key={line}>
-                  {line}
-                  {i < heroLines.length - 1 ? " " : ""}
-                </span>
-              ))}
-            </h1>
+        {/* ---------- HERO ---------- */}
+        <section className="hero" id="top" aria-label="광림건축사사무소">
+          <div className="hero-media" aria-hidden="true">
+            <img src={asset(heroImage)} alt="" fetchPriority="high" decoding="async" />
+          </div>
+          <div className="hero-shade" aria-hidden="true" />
+          <div className="hero-inner wrap">
+            <div className="hero-eyebrow">
+              <span className="hero-eyebrow-line" aria-hidden="true" />
+              <span>Kwanglim Architects — Jeju, Korea</span>
+            </div>
+
+            <div className="hero-copy">
+              <h1 className="hero-title">
+                제주에서 대지와 구조,
+                <br />
+                사람의 삶을 짓다.
+              </h1>
+              <p className="hero-en">
+                <em>Architecture of place, structure &amp; life</em>
+              </p>
+            </div>
+
+            <div className="hero-foot">
+              <ul className="hero-facts">
+                <li>
+                  <span>01</span>
+                  {regNo}
+                </li>
+                <li>
+                  <span>02</span>
+                  단독주택 · 공동주거 · 근린시설
+                </li>
+                <li>
+                  <span>03</span>
+                  Rhino 9 · Grasshopper · BIM
+                </li>
+              </ul>
+              <a className="hero-scroll" href="#manifesto" aria-label="아래로 스크롤">
+                <span>Scroll</span>
+                <span className="hero-scroll-line" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </section>
 
-        <div className="band" id="band" ref={bandRef} onKeyDown={(e) => {
-          if (e.key === "ArrowLeft") setActive((active - 1 + slides.length) % slides.length);
-          if (e.key === "ArrowRight") setActive((active + 1) % slides.length);
-        }}>
-          <div className="band-track" id="band-track" ref={trackRef}>
-            {slides.map((p, i) => (
-              <figure className={"slide" + (i === active ? " is-active" : "")} data-id={p.id} key={p.id}>
-                <div className="slide-art" dangerouslySetInnerHTML={{ __html: plates[p.plate] }} />
-                <button
-                  className="slide-hit"
-                  type="button"
-                  aria-label={`${p.name} 보기`}
-                  aria-current={i === active ? "true" : undefined}
-                  onClick={() => setActive(i)}
-                />
-                <figcaption className="slide-cap">
-                  <div className="slide-name">{p.name}</div>
-                  <div className="slide-desc">{p.desc}</div>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-          <button
-            className="band-nav band-nav--prev"
-            type="button"
-            aria-label="이전 프로젝트"
-            onClick={() => setActive((active - 1 + slides.length) % slides.length)}
-          >
-            {ARROW_L}
-          </button>
-          <button
-            className="band-nav band-nav--next"
-            type="button"
-            aria-label="다음 프로젝트"
-            onClick={() => setActive((active + 1) % slides.length)}
-          >
-            {ARROW_R}
-          </button>
-        </div>
-
-        <section className="section" id="disciplines">
-          <div className="wrap grid12">
-            <div className="disc-label">
-              <span className="label">Disciplines</span>
+        {/* ---------- MANIFESTO ---------- */}
+        <section className="section manifesto" id="manifesto">
+          <div className="wrap">
+            <div className="manifesto-top">
+              <span className="overline">01 — Practice</span>
+              <div>
+                <p className="manifesto-lead" data-reveal>
+                  대지의 조건을 먼저 읽고, 구조가 허락하는 범위 안에서, 오래 남는 건축을 설계합니다.
+                </p>
+                <div className="manifesto-body" data-reveal>
+                  <p>
+                    광림건축사사무소는 제주시와 서귀포시를 중심으로 단독주택과 공동주거, 근린시설의
+                    설계·인허가·감리를 직접 수행합니다. 결정의 근거를 도면과 문서에 함께 남깁니다.
+                  </p>
+                  <p>
+                    도면은 시공을 견디는 문서여야 한다고 생각합니다. 인허가 도서와 실시설계 도면,
+                    BIM 모델을 같은 기준으로 관리해 현장에서 해석이 갈리지 않도록 합니다.
+                  </p>
+                </div>
+              </div>
             </div>
+
+            <div className="manifesto-caps">
+              {capabilities.map(([k, t, d]) => (
+                <div className="cap" key={k} data-reveal>
+                  <span className="cap-k">{k}</span>
+                  <h3>{t}</h3>
+                  <p>{d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ---------- SELECTED WORKS ---------- */}
+        <section className="section works" id="projects">
+          <div className="wrap">
+            <div className="sec-head">
+              <div className="sec-head-top">
+                <span>02 — Selected Works</span>
+                <span>{pad2(projects.length)} Projects</span>
+              </div>
+              <div className="sec-head-main">
+                <h2 className="sec-display" data-reveal>
+                  Selected <em>Works</em>
+                </h2>
+                <p className="sec-note" data-reveal>
+                  다섯 개의 프로젝트. 설계와 인허가, 검토의 기록입니다. 대지와 구조를 읽고 도면으로
+                  옮긴 작업을 선별해 실었습니다.
+                </p>
+              </div>
+            </div>
+
+            <div className="works-toolbar">
+              <div className="filters" aria-label="프로젝트 거르기">
+                <div className="filter">
+                  {CHEV}
+                  <select
+                    aria-label="분야로 거르기"
+                    className={fDisc === "all" ? "is-empty" : undefined}
+                    value={fDisc}
+                    onChange={(e) => setFDisc(e.target.value)}
+                  >
+                    {fields.map(([v, t]) => (
+                      <option value={v} key={v}>
+                        {t}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="filter">
+                  {CHEV}
+                  <select
+                    aria-label="상태로 거르기"
+                    className={fStatus === "all" ? "is-empty" : undefined}
+                    value={fStatus}
+                    onChange={(e) => setFStatus(e.target.value)}
+                  >
+                    {statuses.map(([v, t]) => (
+                      <option value={v} key={v}>
+                        {t}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <button
+                  className="filter-reset"
+                  type="button"
+                  onClick={() => {
+                    setFDisc("all");
+                    setFStatus("all");
+                  }}
+                >
+                  Reset all
+                </button>
+              </div>
+              <div className="works-count">
+                <b>{filterLabel}</b>
+                <span>{pad2(visible.length)} shown</span>
+              </div>
+            </div>
+
+            <div className="works-grid">
+              {visible.map((p) => (
+                <article className="work-card" data-id={p.id} key={p.id}>
+                  <button
+                    className="work-btn"
+                    type="button"
+                    aria-label={`${p.name} 상세 보기`}
+                    onClick={(e) => openModal(p.id, e.currentTarget)}
+                  >
+                    <div className="work-media">
+                      <img src={asset(p.img)} alt={p.imgAlt} loading="lazy" decoding="async" />
+                      <div className="work-veil" aria-hidden="true" />
+                      <span className="work-no" aria-hidden="true">
+                        {pad2(projects.findIndex((x) => x.id === p.id) + 1)}
+                      </span>
+                      <span
+                        className={
+                          "work-status" + (p.status === "사용승인" ? " is-done" : "")
+                        }
+                      >
+                        {p.status}
+                      </span>
+                      <span className="work-view" aria-hidden="true">
+                        View project <i>↗</i>
+                      </span>
+                    </div>
+                    <div className="work-cap">
+                      <div className="work-cap-row">
+                        <h3 className="work-name">{p.name}</h3>
+                        <span className="work-year">{p.year}</span>
+                      </div>
+                      <p className="work-desc">{p.desc}</p>
+                      <p className="work-field">{p.field}</p>
+                    </div>
+                  </button>
+                </article>
+              ))}
+            </div>
+            {visible.length === 0 && <p className="empty">조건에 맞는 프로젝트가 없습니다.</p>}
+          </div>
+        </section>
+
+        {/* ---------- DISCIPLINES ---------- */}
+        <section className="section disciplines" id="disciplines">
+          <div className="wrap">
+            <div className="sec-head sec-head--dark">
+              <div className="sec-head-top">
+                <span>03 — Disciplines</span>
+                <span>{pad2(disciplines.length)} Fields</span>
+              </div>
+              <div className="sec-head-main">
+                <h2 className="sec-display" data-reveal>
+                  What we <em>do</em>
+                </h2>
+                <p className="sec-note" data-reveal>
+                  대지 조건과 법규를 먼저 읽고, 계획과 인허가, 실시설계 도서를 같은 기준으로
+                  정리합니다.
+                </p>
+              </div>
+            </div>
+
             <div className="disc-list">
               {disciplines.map((d, i) => (
                 <div className={"disc-item" + (openDisc === i ? " is-open" : "")} key={d.en}>
@@ -281,12 +433,17 @@ export default function Site() {
                     aria-controls={`dp${i}`}
                     onClick={() => setOpenDisc(openDisc === i ? null : i)}
                   >
-                    <span className="disc-glyph" aria-hidden="true" />
-                    <span className="disc-name">{d.en}</span>
+                    <span className="disc-no" aria-hidden="true">
+                      {pad2(i + 1)}
+                    </span>
+                    <span className="disc-en">{d.en}</span>
                     <span className="disc-ko">{d.ko}</span>
+                    <span className="disc-plus" aria-hidden="true" />
                   </button>
                   <div className="disc-panel" id={`dp${i}`}>
-                    <p>{d.body}</p>
+                    <div className="disc-panel-in">
+                      <p>{d.body}</p>
+                    </div>
                   </div>
                 </div>
               ))}
@@ -294,94 +451,95 @@ export default function Site() {
           </div>
         </section>
 
-        <section className="section" id="projects">
+        {/* ---------- LAB ---------- */}
+        <section className="section lab" id="lab">
           <div className="wrap">
             <div className="sec-head">
-              <p className="statement">
-                <span className="ghost">Projects</span> 다섯 개의 프로젝트. 설계와 인허가, 검토의
-                기록입니다. 사진이 준비되지 않은 자리는 도면으로 대신합니다.
-              </p>
-            </div>
-            <div className="filters">
-              <div className="filter">
-                {CHEV}
-                <select
-                  aria-label="분야로 거르기"
-                  className={fDisc === "all" ? "is-empty" : undefined}
-                  value={fDisc}
-                  onChange={(e) => setFDisc(e.target.value)}
-                >
-                  {fields.map(([v, t]) => (
-                    <option value={v} key={v}>{t}</option>
-                  ))}
-                </select>
+              <div className="sec-head-top">
+                <span>04 — BIM · AI · Rhino Lab</span>
+                <span>Research &amp; Tools</span>
               </div>
-              <div className="filter">
-                {CHEV}
-                <select
-                  aria-label="상태로 거르기"
-                  className={fStatus === "all" ? "is-empty" : undefined}
-                  value={fStatus}
-                  onChange={(e) => setFStatus(e.target.value)}
-                >
-                  {statuses.map(([v, t]) => (
-                    <option value={v} key={v}>{t}</option>
-                  ))}
-                </select>
-              </div>
-              <div className="filter filter--reset">
-                <button
-                  className="filter-reset"
-                  type="button"
-                  onClick={() => {
-                    setFDisc("all");
-                    setFStatus("all");
-                  }}
-                >
-                  All
-                </button>
+              <div className="sec-head-main">
+                <h2 className="sec-display" data-reveal>
+                  The <em>Lab</em>
+                </h2>
+                <p className="sec-note" data-reveal>
+                  도면을 그리기 전에 규칙을 만듭니다. 형태와 조건을 모델에 먼저 넣고, 검토를 끝낸
+                  뒤 도면으로 옮깁니다.
+                </p>
               </div>
             </div>
-            <div className="grid-meta">
-              <span>{filterLabel}</span>
-              <span className="num">{pad2(visible.length)}</span>
+
+            <div className="lab-split">
+              <figure className="lab-figure" data-reveal>
+                <div className="lab-figure-media">
+                  <img
+                    src={asset(labImage)}
+                    alt="제주 사무소의 우드 테이블과 1:50 백색 건축 모형, 도면이 놓인 스튜디오 전경"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span>Kwanglim Studio — Jeju</span>
+                  <span>1:50 model · Rhino 9</span>
+                </figcaption>
+              </figure>
+
+              <div className="lab-cards">
+                {lab.map(([no, title, body]) => (
+                  <div className="lab-card" key={no} data-reveal>
+                    <span className="no">{no}</span>
+                    <h3>{title}</h3>
+                    <p>{body}</p>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="cards">
-              {visible.map((p) => (
-                <article className="card" data-id={p.id} key={p.id}>
-                  <button
-                    className="card-btn"
-                    type="button"
-                    aria-label={`${p.name} 상세 보기`}
-                    onClick={(e) => openModal(p.id, e.currentTarget)}
-                  >
-                    <div className="card-art" dangerouslySetInnerHTML={{ __html: plates[p.plate] }} />
-                    <div className="card-cap">
-                      <div className="card-line">
-                        <span className="card-name">{p.name}</span>
-                        <span className="card-desc">{p.desc}</span>
-                      </div>
-                      <div className="card-meta">{p.field}</div>
-                      <div className="card-meta">{p.year}</div>
-                    </div>
-                  </button>
-                </article>
+
+            <ul className="tool-strip" aria-label="활용 도구와 분야">
+              {[
+                "Rhino 9",
+                "Grasshopper",
+                "BIM Modeling",
+                "Computational Design",
+                "Structural & Code Review",
+                "AI Workflow",
+              ].map((t) => (
+                <li key={t}>{t}</li>
               ))}
-            </div>
-            {visible.length === 0 && (
-              <p className="empty">조건에 맞는 프로젝트가 없습니다.</p>
-            )}
+            </ul>
           </div>
         </section>
 
-        <section className="section" id="studio">
-          <div className="wrap grid12">
-            <div className="studio-label">
-              <span className="label">Studio</span>
+        {/* ---------- STUDIO ---------- */}
+        <section className="section studio" id="studio">
+          <div className="wrap">
+            <div className="sec-head">
+              <div className="sec-head-top">
+                <span>05 — Studio</span>
+                <span>Jeju, Korea</span>
+              </div>
+              <div className="sec-head-main">
+                <h2 className="sec-display" data-reveal>
+                  The <em>Studio</em>
+                </h2>
+                <p className="sec-note" data-reveal>
+                  한 사람이 상담에서 준공까지 책임지는 사무소입니다.
+                </p>
+              </div>
             </div>
-            <div className="studio-body">
-              <p className="studio-lead">한 사람이 상담에서 준공까지 책임지는 사무소입니다.</p>
-              <div className="studio-cols">
+
+            <div className="studio-grid">
+              <div data-reveal>
+                <p className="studio-quote">
+                  “도면은 시공을 견디는 문서여야 한다고 생각합니다.”
+                </p>
+                <p className="studio-sign">
+                  <b>오준철</b> 대표 건축사 · {regNo}
+                </p>
+              </div>
+              <div className="studio-cols" data-reveal>
                 <div>
                   <p>
                     광림건축사사무소는 제주시와 서귀포시를 중심으로 단독주택과 공동주거, 근린시설의
@@ -389,8 +547,8 @@ export default function Site() {
                     허락하는 범위 안에서 계획을 세웁니다.
                   </p>
                   <p>
-                    도면은 시공을 견디는 문서여야 한다고 생각합니다. 인허가 도서와 실시설계 도면,
-                    BIM 모델을 같은 기준으로 관리해 현장에서 해석이 갈리지 않도록 합니다.
+                    인허가 도서와 실시설계 도면, BIM 모델을 같은 기준으로 관리해 현장에서 해석이
+                    갈리지 않도록 합니다.
                   </p>
                 </div>
                 <div>
@@ -399,172 +557,200 @@ export default function Site() {
                     반복 수정을 모델에서 먼저 끝내고 도면으로 옮깁니다.
                   </p>
                   <p>
-                    건축사 대상 세미나와 워크숍을 진행하며, 사무소에서 쓰는 도구를 직접 만들어 실무에
-                    적용합니다.
+                    건축사 대상 세미나와 워크숍을 진행하며, 사무소에서 쓰는 도구를 직접 만들어
+                    실무에 적용합니다.
                   </p>
-                  <p className="studio-sign">오준철 · 대표 건축사</p>
                 </div>
               </div>
-              <ol className="process">
-                {process.map(([no, title, body]) => (
-                  <li key={no}>
-                    <span className="no">{no}</span>
-                    <span className="t">{title}</span>
-                    <span className="d">{body}</span>
-                  </li>
-                ))}
-              </ol>
-              <dl className="practice">
-                {practice.map(([k, v]) => (
-                  <div className="row" key={k}>
-                    <dt>{k}</dt>
-                    <dd>{v}</dd>
+            </div>
+
+            <ol className="process">
+              {processSteps.map(([no, title, body]) => (
+                <li key={no} data-reveal>
+                  <span className="no">{no}</span>
+                  <h3>{title}</h3>
+                  <p>{body}</p>
+                </li>
+              ))}
+            </ol>
+
+            <dl className="practice" data-reveal>
+              {practice.map(([k, v]) => (
+                <div className="row" key={k}>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        <Insights />
+
+        {/* ---------- CONTACT ---------- */}
+        <section className="section contact" id="contact">
+          <div className="wrap">
+            <div className="sec-head sec-head--dark">
+              <div className="sec-head-top">
+                <span>07 — Contact</span>
+                <span>Jeju · Seogwipo</span>
+              </div>
+              <div className="sec-head-main">
+                <h2 className="sec-display" data-reveal>
+                  Start a <em>conversation</em>
+                </h2>
+                <p className="sec-note" data-reveal>
+                  대지와 일정을 알려 주시면, 다음 단계를 함께 정리합니다.
+                </p>
+              </div>
+            </div>
+
+            <div className="contact-grid">
+              <h3 className="contact-h" data-reveal>
+                상담은 사무소로 문의를 받습니다.
+                <br />
+                대지와 일정을 알려 주시면 다음 단계를 함께 정리합니다.
+              </h3>
+              <dl className="contact-list" data-reveal>
+                {contact.map(([k, v]) => (
+                  <div className="contact-row" key={k}>
+                    <dt className="k">{k}</dt>
+                    <dd className="v">{v}</dd>
                   </div>
                 ))}
               </dl>
             </div>
           </div>
         </section>
-
-        <section className="section" id="lab">
-          <div className="wrap grid12">
-            <div className="contact-label">
-              <span className="label">BIM &amp; AI Lab</span>
-            </div>
-            <div className="contact-body">
-              <p className="lab-lead">
-                도면을 그리기 전에 규칙을 만듭니다. 형태와 조건을 모델에 먼저 넣고, 검토를 끝낸 뒤
-                도면으로 옮깁니다.
-              </p>
-            </div>
-          </div>
-          <div className="lab-art" aria-hidden="true" dangerouslySetInnerHTML={{ __html: plates.GRAPH }} />
-          <div className="wrap">
-            <div className="lab-grid">
-              {lab.map(([no, title, body]) => (
-                <div className="lab-item" key={no}>
-                  <span className="no">{no}</span>
-                  <h3>{title}</h3>
-                  <p>{body}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <Insights />
-
-        <section className="section" id="contact">
-          <div className="wrap grid12">
-            <div className="contact-label">
-              <span className="label">Contact</span>
-            </div>
-            <div className="contact-body">
-              <h2 className="contact-h">
-                상담은 사무소로 문의를 받습니다. 대지와 일정을 알려 주시면 다음 단계를 함께
-                정리합니다.
-              </h2>
-              <div className="contact-list">
-                {contact.map(([k, v]) => (
-                  <div className="contact-row" key={k}>
-                    <span className="k">{k}</span>
-                    <span className="v" dangerouslySetInnerHTML={{ __html: v }} />
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer className="site-foot">
-        <div className="wrap grid12">
-          <div className="foot-word">
+        <div className="wrap">
+          <div className="foot-top">
+            <div className="foot-mark">
+              Kwanglim
+              <span>광림건축사사무소 — Architects, Jeju</span>
+            </div>
             <div className="foot-cols">
               <div className="foot-col">
                 <h4>General</h4>
                 <ul>
-                  <li><a href="#projects">Projects</a></li>
-                  <li><a href="#disciplines">Disciplines</a></li>
-                  <li><a href="#lab">BIM &amp; AI Lab</a></li>
-                  <li><a href="#insights">Insights</a></li>
-                  <li><a href="#studio">Studio</a></li>
-                  <li><a href="#contact">Contact</a></li>
+                  {menu.map(([href, en]) => (
+                    <li key={href}>
+                      <a href={href}>{en}</a>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div className="foot-col">
                 <h4>Contact</h4>
                 <ul>
-                  <li><span className="dim">공개 연락처 준비 중</span></li>
-                  <li><span className="dim">제주특별자치도 제주시 · 서귀포시</span></li>
-                  <li><span className="dim">제주특별자치도-건축사 사무소-1134</span></li>
+                  <li>
+                    <span className="dim">공개 연락처 준비 중</span>
+                  </li>
+                  <li>
+                    <span className="dim">제주특별자치도 제주시 · 서귀포시</span>
+                  </li>
+                  <li>
+                    <span className="dim">{regNo}</span>
+                  </li>
                 </ul>
               </div>
               <div className="foot-col">
                 <h4>Practice</h4>
                 <ul>
-                  <li><span className="dim">광림건축사사무소</span></li>
-                  <li><span className="dim">대표 건축사 오준철</span></li>
-                  <li><span className="dim">제주특별자치도-건축사 사무소-1134</span></li>
+                  <li>
+                    <span className="dim">광림건축사사무소</span>
+                  </li>
+                  <li>
+                    <span className="dim">대표 건축사 오준철</span>
+                  </li>
+                  <li>
+                    <span className="dim">Rhino 9 · Grasshopper · BIM</span>
+                  </li>
                 </ul>
               </div>
             </div>
           </div>
-        </div>
-        <div className="wrap">
           <div className="foot-bottom">
             <span>© 광림건축사사무소 2026</span>
             <span>Kwanglim Architects · Jeju, Korea</span>
+            <span>{regNo}</span>
           </div>
         </div>
       </footer>
 
+      {/* ---------- PROJECT DRAWER ---------- */}
       <div
-        className={"modal" + (modalProject ? " is-open" : "")}
+        className={"drawer" + (modalProject ? " is-open" : "")}
         id="modal"
         role="dialog"
         aria-modal="true"
         aria-labelledby="m-name"
         aria-hidden={!modalProject}
       >
-        <div className="modal-bar">
-          <button className="close-btn" type="button" onClick={closeModal}>
-            Close {X_ICON}
-          </button>
-          <span>Project {modalIndex >= 0 ? `${pad2(modalIndex + 1)} / ${pad2(projects.length)}` : ""}</span>
-        </div>
-        {modalProject && (
-          <div className="modal-inner">
-            <h2 className="modal-h" id="m-name">{modalProject.name}</h2>
-            <p className="modal-sub">{modalProject.desc}</p>
-            <div className="modal-meta">{modalProject.meta}</div>
-            <div className="modal-art" dangerouslySetInnerHTML={{ __html: plates[modalProject.plate] }} />
-            <div className="modal-body">
-              <div className="label">개요</div>
-              <div className="modal-text">
-                <p>{modalProject.body}</p>
-                <dl className="spec">
-                  {modalProject.spec.map(([k, v]) => (
-                    <div className="spec-row" key={k}>
-                      <dt>{k}</dt>
-                      <dd>{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            </div>
-            <nav className="modal-nav" aria-label="다른 프로젝트">
-              <button className="prev" type="button" onClick={() => stepModal(-1)}>
-                <small>← 이전</small>
-                <span>{projects[(modalIndex - 1 + projects.length) % projects.length].name}</span>
-              </button>
-              <button className="next" type="button" onClick={() => stepModal(1)}>
-                <small>다음 →</small>
-                <span>{projects[(modalIndex + 1) % projects.length].name}</span>
-              </button>
-            </nav>
+        <div className="drawer-backdrop" onClick={closeModal} aria-hidden="true" />
+        <div className="drawer-panel">
+          <div className="drawer-bar">
+            <button className="close-btn" type="button" data-close onClick={closeModal}>
+              Close {X_ICON}
+            </button>
+            <span>
+              Project {modalIndex >= 0 ? `${pad2(modalIndex + 1)} / ${pad2(projects.length)}` : ""}
+            </span>
           </div>
-        )}
+          {modalProject && (
+            <>
+              <div className="drawer-media">
+                <img src={asset(modalProject.img)} alt={modalProject.imgAlt} decoding="async" />
+                <span
+                  className={
+                    "work-status" + (modalProject.status === "사용승인" ? " is-done" : "")
+                  }
+                >
+                  {modalProject.status}
+                </span>
+              </div>
+              <div className="drawer-content">
+                <p className="drawer-meta-line">
+                  <span>{modalProject.field}</span>
+                  <span>{modalProject.year}</span>
+                </p>
+                <h2 className="drawer-h" id="m-name">
+                  {modalProject.name}
+                </h2>
+                <p className="drawer-sub">{modalProject.desc}</p>
+                <p className="drawer-meta">{modalProject.meta}</p>
+
+                <div className="drawer-body">
+                  <div className="drawer-label">개요</div>
+                  <div className="drawer-text">
+                    <p>{modalProject.body}</p>
+                    <dl className="spec">
+                      {modalProject.spec.map(([k, v]) => (
+                        <div className="spec-row" key={k}>
+                          <dt>{k}</dt>
+                          <dd>{v}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </div>
+                </div>
+
+                <nav className="drawer-nav" aria-label="다른 프로젝트">
+                  <button className="prev" type="button" onClick={() => stepModal(-1)}>
+                    <small>← 이전</small>
+                    <span>{projects[(modalIndex - 1 + projects.length) % projects.length].name}</span>
+                  </button>
+                  <button className="next" type="button" onClick={() => stepModal(1)}>
+                    <small>다음 →</small>
+                    <span>{projects[(modalIndex + 1) % projects.length].name}</span>
+                  </button>
+                </nav>
+              </div>
+            </>
+          )}
+        </div>
       </div>
     </>
   );

@@ -42,7 +42,9 @@ const generatedAt = insightsData.generatedAt;
 const seminarNotes = seminarData.notes as SeminarNote[];
 const seminarNotice = seminarData.notice;
 
-const STEP = 8;
+const STEP = 9;
+
+const pad2 = (n: number) => ("0" + n).slice(-2);
 
 function formatDate(iso: string) {
   const d = new Date(iso);
@@ -79,6 +81,8 @@ export default function Insights() {
       .slice(0, 8);
   }, []);
 
+  const topTags = useMemo(() => new Set(tagList.map(([t]) => t)), [tagList]);
+
   const filtered = useMemo(
     () => (tag === "all" ? items : items.filter((it) => it.tags.includes(tag))),
     [tag],
@@ -88,25 +92,29 @@ export default function Insights() {
   const filterLabel = tag === "all" ? "All insights" : tag;
 
   return (
-    <section className="section" id="insights">
-      <div className="wrap grid12">
-        <div className="ins-label">
-          <span className="label">Insights</span>
-        </div>
-        <div className="ins-body">
-          <p className="ins-lead">
-            <span className="ghost">Architecture &amp; AI.</span> 공개 매체의 최신 건축·기술
-            기사를 매일 자동으로 모아, 원문 링크와 함께 싣습니다.
-          </p>
-          <p className="ins-sub">
-            ArchDaily · Dezeen · McNeel Rhino Blog · AEC Magazine · designboom의 공개 RSS를
-            GitHub Actions가 하루 한 번 수집합니다. 기사 전문은 복제하지 않으며, 유료 매체의
-            세미나 요약 노트는 원문 대신 사무소의 정리만 이 자리에 게시합니다.
-          </p>
-        </div>
-      </div>
-
+    <section className="section insights" id="insights">
       <div className="wrap">
+        <div className="sec-head">
+          <div className="sec-head-top">
+            <span>06 — Insights &amp; Seminar Notes</span>
+            <span>{pad2(items.length)} Articles</span>
+          </div>
+          <div className="sec-head-main">
+            <h2 className="sec-display" data-reveal>
+              Architecture <em>&amp; AI</em>
+            </h2>
+            <p className="sec-note" data-reveal>
+              공개 매체의 최신 건축·기술 기사를 매일 자동으로 모아, 원문 링크와 함께 싣습니다.
+            </p>
+          </div>
+        </div>
+
+        <p className="ins-sub" data-reveal>
+          ArchDaily · Dezeen · McNeel Rhino Blog · AEC Magazine · designboom의 공개 RSS를 GitHub
+          Actions가 하루 한 번 수집합니다. 기사 전문은 복제하지 않으며, 유료 매체의 세미나 요약
+          노트는 원문 대신 사무소의 정리만 이 자리에 게시합니다.
+        </p>
+
         <div className="ins-filters" role="tablist" aria-label="인사이트 태그로 거르기">
           <button
             className={"ins-filter" + (tag === "all" ? " is-on" : "")}
@@ -118,7 +126,7 @@ export default function Insights() {
               setShown(STEP);
             }}
           >
-            All
+            All <span className="ins-count">{pad2(items.length)}</span>
           </button>
           {tagList.map(([t, n]) => (
             <button
@@ -132,28 +140,32 @@ export default function Insights() {
                 setShown(STEP);
               }}
             >
-              {t} <span className="ins-count">{n}</span>
+              {t} <span className="ins-count">{pad2(n)}</span>
             </button>
           ))}
         </div>
 
-        <div className="grid-meta ins-meta">
+        <div className="ins-meta">
           <span>{filterLabel}</span>
-          <span className="num">{("0" + filtered.length).slice(-2)}</span>
+          <span className="num">{pad2(filtered.length)}</span>
         </div>
 
         {filtered.length > 0 ? (
           <>
             <div className="ins-grid">
-              {visible.map((it) => (
-                <article className="ins-item" key={it.id}>
-                  <div className="ins-top">
-                    <span className="ins-src">{it.source}</span>
+              {visible.map((it, i) => (
+                <article
+                  className="ins-card"
+                  key={it.id}
+                  style={{ animationDelay: `${(i % STEP) * 35}ms` }}
+                >
+                  <div className="ins-card-top">
+                    <span className="ins-badge">{it.source}</span>
                     <time className="ins-date" dateTime={it.publishedAt}>
                       {formatDate(it.publishedAt)}
                     </time>
                   </div>
-                  <h3 className="ins-title">
+                  <h3 className="ins-card-title">
                     <a href={it.url} target="_blank" rel="noopener noreferrer">
                       {it.title}
                       <span className="ins-arrow" aria-hidden="true">
@@ -162,11 +174,27 @@ export default function Insights() {
                       </span>
                     </a>
                   </h3>
-                  <p className="ins-ex">{it.excerpt}</p>
-                  <div className="ins-tags">
-                    {it.tags.map((t) => (
-                      <span key={t}>{t}</span>
-                    ))}
+                  <p className="ins-card-ex">{it.excerpt}</p>
+                  <div className="ins-card-foot">
+                    {it.tags.map((t) =>
+                      topTags.has(t) ? (
+                        <button
+                          type="button"
+                          className="tag tag-btn"
+                          key={t}
+                          onClick={() => {
+                            setTag(t);
+                            setShown(STEP);
+                          }}
+                        >
+                          {t}
+                        </button>
+                      ) : (
+                        <span className="tag" key={t}>
+                          {t}
+                        </span>
+                      ),
+                    )}
                   </div>
                 </article>
               ))}
@@ -178,11 +206,11 @@ export default function Insights() {
                   type="button"
                   onClick={() => setShown((s) => s + STEP)}
                 >
-                  More insights ({filtered.length - shown})
+                  More insights <span aria-hidden="true">+</span> {filtered.length - shown}
                 </button>
               ) : (
                 <span className="ins-more-note">
-                  {("0" + filtered.length).slice(-2)} of {("0" + filtered.length).slice(-2)}
+                  {pad2(filtered.length)} of {pad2(filtered.length)} articles shown
                 </span>
               )}
             </div>
@@ -193,51 +221,56 @@ export default function Insights() {
       </div>
 
       <div className="wrap ins-seminar-wrap">
-        <div className="grid12">
-          <div className="ins-label">
-            <span className="label">Seminar Notes</span>
-          </div>
-          <div className="ins-body">
-            <p className="ins-seminar-lead">
-              유료 매체와 세미나에서 읽은 내용을 정리한 노트입니다. 원문은 옮기지 않고, 요약과
-              사무소의 코멘트만 남깁니다.
-            </p>
-            <div className="ins-notes">
-              {seminarNotes.map((n) => (
-                <article className={"ins-note" + (n.status === "upcoming" ? " is-upcoming" : "")} key={n.id}>
-                  <div className="ins-top">
-                    <span className="ins-src">
-                      {n.publication} · {n.date}
-                    </span>
-                    <span className="ins-status">
-                      {n.status === "upcoming" ? "준비 중" : n.statusLabel || "Seminar note"}
-                    </span>
-                  </div>
-                  <h3 className="ins-note-title">{n.title}</h3>
-                  {n.summary ? <p className="ins-note-summary">{n.summary}</p> : null}
-                  {n.takeaways.length > 0 ? (
-                    <ul className="ins-takeaways">
-                      {n.takeaways.map((t) => (
-                        <li key={t}>{t}</li>
-                      ))}
-                    </ul>
-                  ) : n.status === "upcoming" ? (
-                    <p className="ins-note-pending">
-                      세미나 요약 노트를 정리하고 있습니다. 원문 인용 없이 요약만 게시합니다.
-                    </p>
-                  ) : null}
-                  <div className="ins-tags">
-                    {n.tags.map((t) => (
-                      <span key={t}>{t}</span>
-                    ))}
-                  </div>
-                  {n.sourceNote ? <p className="ins-note-source">{n.sourceNote}</p> : null}
-                </article>
-              ))}
-            </div>
-            <p className="ins-notice">{seminarNotice}</p>
-          </div>
+        <div className="ins-subhead">
+          <span className="overline">Seminar Notes</span>
+          <h3 className="ins-seminar-title" data-reveal>
+            세미나 <em>노트</em>
+          </h3>
+          <p className="ins-seminar-lead" data-reveal>
+            유료 매체와 세미나에서 읽은 내용을 정리한 노트입니다. 원문은 옮기지 않고, 요약과
+            사무소의 코멘트만 남깁니다.
+          </p>
         </div>
+
+        <div className="notes-grid">
+          {seminarNotes.map((n, i) => (
+            <article
+              className={"note-card" + (n.status === "upcoming" ? " is-upcoming" : "")}
+              key={n.id}
+              style={{ animationDelay: `${i * 80}ms` }}
+            >
+              <div className="note-top">
+                <span className="note-pub">{n.publication}</span>
+                <span className="note-date">{n.date}</span>
+              </div>
+              <h4 className="note-title">{n.title}</h4>
+              {n.summary ? <p className="note-summary">{n.summary}</p> : null}
+              {n.takeaways.length > 0 ? (
+                <ul className="note-takeaways">
+                  {n.takeaways.map((t, j) => (
+                    <li key={t}>
+                      <span>{pad2(j + 1)}</span>
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              ) : n.status === "upcoming" ? (
+                <p className="note-summary">
+                  세미나 요약 노트를 정리하고 있습니다. 원문 인용 없이 요약만 게시합니다.
+                </p>
+              ) : null}
+              <div className="tags">
+                {n.tags.map((t) => (
+                  <span className="tag" key={t}>
+                    {t}
+                  </span>
+                ))}
+              </div>
+              {n.sourceNote ? <p className="note-source">{n.sourceNote}</p> : null}
+            </article>
+          ))}
+        </div>
+        <p className="ins-notice">{seminarNotice}</p>
       </div>
 
       <div className="wrap">

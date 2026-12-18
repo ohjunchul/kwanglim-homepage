@@ -1,7 +1,7 @@
 # 광림건축사사무소 홈페이지 — Kwanglim Architects
 
 제주 기반 건축설계·감리 사무소 **광림건축사사무소**의 공식 홈페이지입니다.
-Snøhetta 스타일(흰 바탕 · 무채색 · 얇은 산세리프 · 1px 선)을 기준으로 만든 Next.js 15 정적 사이트를
+현무암 차콜 · 웜 스톤 · 화이트의 교차 배치와 Instrument Serif 에디토리얼 타이포그래피, 실사풍 건축 이미지로 만든 Next.js 15 정적 사이트를
 **GitHub Pages(무료)** 에 배포하고, 공개 매체의 건축·AI 기사를 **매일 자동 수집**합니다.
 
 - 라이브: <https://ohjunchul.github.io/kwanglim-homepage/>
@@ -13,14 +13,14 @@ Snøhetta 스타일(흰 바탕 · 무채색 · 얇은 산세리프 · 1px 선)�
 
 ```
 app/                    layout.tsx · page.tsx · globals.css · icon.svg
-components/             Site.tsx (전체 화면 + 인터랙션) · Insights.tsx (인사이트) · Plates.tsx (SVG 도판)
+components/             Site.tsx (전체 화면 + 인터랙션) · Insights.tsx (인사이트)
 data/site.ts            프로젝트·분야·사무소·공정·연락처 (편집 가능한 사이트 데이터)
 scripts/fetch-insights.mjs   공개 RSS/Atom 수집기 (Node 22 내장 fetch, 의존성 0개)
 scripts/ci/build.sh          GitHub Actions 빌드 단계 (npm ci → 수집 → 커밋 → next build)
 src/data/insights.json       자동 생성되는 최신 기사 목록
 src/data/seminar-notes.json  세미나 요약 노트 슬롯 (수동 편집)
 .github/workflows/deploy-and-sync.yml  매일 수집 → 커밋 → 정적 빌드 → GitHub Pages 배포
-public/                 정적 파일 (.nojekyll 포함)
+public/                 정적 파일 (.nojekyll · images/ 실사풍 건축 이미지 5장)
 ```
 
 ## Insights · Architecture & AI
