@@ -600,7 +600,7 @@ export default function Site() {
                   Start a <em>conversation</em>
                 </h2>
                 <p className="sec-note" data-reveal>
-                  대지와 일정을 알려 주시면, 다음 단계를 함께 정리합니다.
+                  제주시와 서귀포시에서 설계·인허가·감리를 직접 수행합니다.
                 </p>
               </div>
             </div>

@@ -169,7 +169,6 @@ export default function Insights() {
                     <a href={it.url} target="_blank" rel="noopener noreferrer">
                       {it.title}
                       <span className="ins-arrow" aria-hidden="true">
-                        {" "}
                         ↗
                       </span>
                     </a>

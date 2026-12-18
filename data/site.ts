@@ -161,7 +161,7 @@ export const disciplines: Discipline[] = [
 ];
 
 export const fields: [string, string][] = [
-  ["all", "Disciplines"],
+  ["all", "All Disciplines"],
   ["architecture", "Architecture"],
   ["multi", "Multi-Family Housing"],
   ["public", "Public & Cultural"],
@@ -169,7 +169,7 @@ export const fields: [string, string][] = [
   ["ai", "AI Structural Workflow"],
 ];
 export const statuses: [string, string][] = [
-  ["all", "Status"],
+  ["all", "All Statuses"],
   ["사용승인", "사용승인"],
   ["진행", "진행"],
   ["설계중", "설계중"],
