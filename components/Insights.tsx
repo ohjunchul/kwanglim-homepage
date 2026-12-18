@@ -168,9 +168,6 @@ export default function Insights() {
                   <h3 className="ins-card-title">
                     <a href={it.url} target="_blank" rel="noopener noreferrer">
                       {it.title}
-                      <span className="ins-arrow" aria-hidden="true">
-                        ↗
-                      </span>
                     </a>
                   </h3>
                   <p className="ins-card-ex">{it.excerpt}</p>

@@ -1555,19 +1555,16 @@ button {
   color: var(--accent);
 }
 
-.ins-arrow {
-  display: inline-block;
+.ins-card-title a::after {
+  content: "↗";
   margin-left: 7px;
   font-size: 14px;
   font-weight: 400;
   color: var(--muted);
-  transition:
-    transform 0.35s var(--ease),
-    color 0.35s;
+  transition: color 0.35s;
 }
 
-.ins-card:hover .ins-arrow {
-  transform: translate(3px, -3px);
+.ins-card:hover .ins-card-title a::after {
   color: var(--accent);
 }
 
