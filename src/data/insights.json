@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:55:52.481Z",
+  "generatedAt": "2026-12-18T10:00:39.016Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -39,6 +39,18 @@
     }
   ],
   "items": [
+    {
+      "id": "dezeen-33e75f11fce9",
+      "title": "The top 10 staircases of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/18/top-staircases-2026-review/",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "excerpt": "A kilometre-long external staircase, a helical staircase and a \"caterpillar\" staircase are among the 10 staircases of the year in our 2026 review.",
+      "tags": [
+        "Architecture"
+      ]
+    },
     {
       "id": "dezeen-cdcd930cff62",
       "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release",
@@ -245,18 +257,6 @@
       "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
       "publishedAt": "2026-12-17T15:00:00.000Z",
       "excerpt": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-8c8d045408ee",
-      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "excerpt": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of…",
       "tags": [
         "Architecture"
       ]
