@@ -16,6 +16,7 @@ app/                    layout.tsx · page.tsx · globals.css · icon.svg
 components/             Site.tsx (전체 화면 + 인터랙션) · Insights.tsx (인사이트) · Plates.tsx (SVG 도판)
 data/site.ts            프로젝트·분야·사무소·공정·연락처 (편집 가능한 사이트 데이터)
 scripts/fetch-insights.mjs   공개 RSS/Atom 수집기 (Node 22 내장 fetch, 의존성 0개)
+scripts/ci/build.sh          GitHub Actions 빌드 단계 (npm ci → 수집 → 커밋 → next build)
 src/data/insights.json       자동 생성되는 최신 기사 목록
 src/data/seminar-notes.json  세미나 요약 노트 슬롯 (수동 편집)
 .github/workflows/deploy-and-sync.yml  매일 수집 → 커밋 → 정적 빌드 → GitHub Pages 배포
@@ -60,14 +61,15 @@ NEXT_PUBLIC_BASE_PATH=/kwanglim-homepage npm run build
 
 ## 배포 (GitHub Pages, 무료)
 
-`.github/workflows/deploy-and-sync.yml` 이 다음을 수행합니다.
+`.github/workflows/deploy-and-sync.yml` 이 다음을 수행합니다 (빌드 단계는 `scripts/ci/build.sh`).
 
-1. `main` push / 매일 스케줄 / 수동 실행(`workflow_dispatch`)
-2. `node scripts/fetch-insights.mjs` 로 `src/data/insights.json` 갱신 → 변경 시 자동 커밋
-3. `actions/configure-pages` 로 base path 확인 → `NEXT_PUBLIC_BASE_PATH` 를 넘겨 `next build` (`output: "export"`)
-4. `actions/upload-pages-artifact` → `actions/deploy-pages` 로 배포
+1. `main` push / 매일 05:00 KST 스케줄(`0 20 * * *`) / 수동 실행(`workflow_dispatch`)
+2. `actions/configure-pages` 로 base path 확인 → `scripts/ci/build.sh` 실행
+   (npm ci → `node scripts/fetch-insights.mjs` → `insights.json` 변경 시에만 자동 커밋 → `next build` 정적 export)
+3. `actions/upload-pages-artifact` → `actions/deploy-pages` 로 배포
 
-> 저장소 **Settings → Pages → Build and deployment → Source** 는 `GitHub Actions` 여야 합니다.
+> 저장소 **Settings → Pages → Build and deployment → Source** 는 `GitHub Actions` 입니다.
+> 로컬에서 workflow 파일을 직접 고쳐 push 하려면 GitHub App의 `workflows` 권한이 필요합니다. 막히면 GitHub 웹의 `.github/workflows/deploy-and-sync.yml` 편집 화면에서 수정하세요.
 
 ## 개인정보 처리
 
