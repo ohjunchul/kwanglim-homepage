@@ -1350,6 +1350,13 @@ button {
   color: var(--muted);
 }
 
+.ins-note-source {
+  margin: 10px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted-2);
+}
+
 .ins-notice {
   margin: 18px 0 0;
   font-size: 12px;

@@ -21,10 +21,12 @@ type SeminarNote = {
   title: string;
   date: string;
   status: string;
+  statusLabel?: string;
   summary: string;
   takeaways: string[];
   tags: string[];
   sourceUrl: string;
+  sourceNote?: string;
 };
 
 const items = insightsData.items as InsightItem[];
@@ -208,7 +210,7 @@ export default function Insights() {
                       {n.publication} · {n.date}
                     </span>
                     <span className="ins-status">
-                      {n.status === "upcoming" ? "준비 중" : "Seminar note"}
+                      {n.status === "upcoming" ? "준비 중" : n.statusLabel || "Seminar note"}
                     </span>
                   </div>
                   <h3 className="ins-note-title">{n.title}</h3>
@@ -229,6 +231,7 @@ export default function Insights() {
                       <span key={t}>{t}</span>
                     ))}
                   </div>
+                  {n.sourceNote ? <p className="ins-note-source">{n.sourceNote}</p> : null}
                 </article>
               ))}
             </div>
