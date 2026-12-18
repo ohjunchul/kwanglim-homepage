@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:02:58.031Z",
+  "generatedAt": "2026-12-18T09:55:52.481Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -49,6 +49,19 @@
       "excerpt": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms.",
       "tags": [
         "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-f8c54c4aacd6",
+      "title": "symmetrical L-shaped plan opens 50-sqm timber weekend cabin toward belgian forest",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/symmetrical-l-shaped-plan-opens-50-sqm-timber-weekend-cabin-toward-belgian-forest/",
+      "publishedAt": "2026-12-18T07:15:15.000Z",
+      "excerpt": "unfurled timber holiday house by polygoon architectuur contrasts a perforated front facade with a fully glazed rear elevation opening into the woods.",
+      "tags": [
+        "Sustainability",
+        "Housing"
       ]
     },
     {
@@ -283,18 +296,6 @@
       "excerpt": "after two weeks of public voting, the designboom community has chosen the technology winners of the inaugural designboom readers mark 2026.",
       "tags": [
         "Technology"
-      ]
-    },
-    {
-      "id": "designboom-7c24f37e180e",
-      "title": "frankfurt rheinmain builds on its world design capital legacy",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/world-design-capital-frankfurt-rheinmain-legacy/",
-      "publishedAt": "2026-12-17T10:55:51.000Z",
-      "excerpt": "five recommendations aim to embed design in public policy, climate adaptation, and everyday life across the region.",
-      "tags": [
-        "Sustainability"
       ]
     },
     {
