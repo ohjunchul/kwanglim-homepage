@@ -1,0 +1,339 @@
+{
+  "generatedAt": "2026-12-18T08:57:36.926Z",
+  "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
+  "sources": [
+    {
+      "id": "archdaily",
+      "name": "ArchDaily",
+      "url": "https://www.archdaily.com/rss",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "id": "dezeen",
+      "name": "Dezeen",
+      "url": "https://www.dezeen.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "id": "rhino",
+      "name": "McNeel · Rhino Blog",
+      "url": "https://blog.rhino3d.com/feeds/posts/default",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "id": "aecmag",
+      "name": "AEC Magazine",
+      "url": "https://aecmag.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "id": "designboom",
+      "name": "designboom",
+      "url": "https://www.designboom.com/feed/",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "items": [
+    {
+      "id": "aecmag-fc4fd3e22ec9",
+      "title": "Which workstation is right for your AEC workflow?",
+      "source": "AEC Magazine",
+      "sourceUrl": "https://aecmag.com/feed/",
+      "url": "https://aecmag.com/sponsored-content/which-workstation-is-right-for-your-aec-workflow/",
+      "publishedAt": "2026-12-18T07:00:28.000Z",
+      "excerpt": "Matching the right machine to the right role matters as much as the hardware itself",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "dezeen-61817804e949",
+      "title": "Madeleine Blanchfield designs off-grid Australian home to let the land “reveal its own potential”",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/18/madeleine-blanchfield-seafarm-house-australia/",
+      "publishedAt": "2026-12-18T06:00:00.000Z",
+      "excerpt": "Madeleine Blanchfield Architects has designed a rural family home in Australia that is embedded within the natural landscape.",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-3d2b63caf528",
+      "title": "Programa helps Havard Cooper renovate historic Greenwich Village maisonette",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "excerpt": "New York architect Havard Cooper's use of Programa's project delivery software to renovate a Greenwich Village maisonette is detailed in a new video.",
+      "tags": [
+        "Technology",
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-f836c704ce8e",
+      "title": "House in Kido / Atelier Nagara Architectural Design Office",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1189896/house-in-kido-atelier-nagara-architectural-design-office",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "excerpt": "Located in Shiga Prefecture, Japan, this residence for a family of four returns to the primordial spaces humans instinctively seek, pursuing the essential richness of daily…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-9a9640958fcf",
+      "title": "poh sin studio’s radial steel-and-acrylic dome bathes visitors in prismatic light in malaysia",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/poh-sin-studio-radial-steel-acrylic-dome-prismatic-light-malaysia-first-light-pamela-tan/",
+      "publishedAt": "2026-12-18T02:45:45.000Z",
+      "excerpt": "first light pairs a skeletal white steel frame with iridescent acrylic panels that split light into shifting color inside a central dome.",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-066704335e90",
+      "title": "LongiPark! / Shma Company Limited",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190294/longipark-shma-company-limited",
+      "publishedAt": "2026-12-18T02:00:00.000Z",
+      "excerpt": "Today, the most pressing health challenges are driven not by viruses or accidents, but by lifestyle, including unhealthy diets, physical inactivity, and accumulated urban stress…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-55968ea1d2b9",
+      "title": "SUNYATA · Pingcheng Courtyard Hotel / Saussure Architects",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190363/sunyata-star-pingcheng-courtyard-hotel-saussure-architects",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "Pingcheng Courtyard is a work awakened by time and drawn back into the torrent of history and the fissures of culture. Leaping repeatedly from one historical moment to an even…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-111c87ef7e81",
+      "title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
+      "publishedAt": "2026-12-17T19:10:26.000Z",
+      "excerpt": "peer collective and kateřina šedá use modular stage trusses, hanging curtains, and a shape-shifting confessional to turn římské náměstí into an accessible holiday venue.",
+      "tags": [
+        "Technology",
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "archdaily-4e5fed00c404",
+      "title": "San Bruno Beach House / reyesrios+larraín arquitectos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "excerpt": "Three pavilions have been carefully settled on a long but narrow plot, to create a visually rich sequence of solid-void / public-private / open-close volumes and spaces. Designed…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-6ff3eab99e0d",
+      "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/",
+      "publishedAt": "2026-12-17T17:45:30.000Z",
+      "excerpt": "clad in 2,270 photovoltaic panels, the renewable energy maintenance facility generates nearly twice the electricity it needs to operate.",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "dezeen-95d5fe2702d0",
+      "title": "Waldorf Astoria supertall skyscraper tops out in Miami",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/",
+      "publishedAt": "2026-12-17T17:00:46.000Z",
+      "excerpt": "Designed by Sieger Suarez Architects and Uruguayan architect Carlos Ott, the Waldorf Astoria Hotel & Residences has topped out in Miami and become the city's first supertall and…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-fe94937258ea",
+      "title": "Grama House / Studio Arthur Casas",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190453/grama-house-studio-arthur-casas",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "Located in Fazenda da Grama, a residential community in Itupeva, São Paulo, Casa Grama is a single-family residence designed by Studio Arthur Casas for a couple and their three…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "rhino-04272c5cbcab",
+      "title": "Rhino 9 is here!",
+      "source": "McNeel · Rhino Blog",
+      "sourceUrl": "https://blog.rhino3d.com/feeds/posts/default",
+      "url": "https://blog.rhino3d.com/2026/12/rhino-9-is-here.html",
+      "publishedAt": "2026-12-17T16:23:17.965Z",
+      "excerpt": "Rhino 9 for Windows and Mac has been released. It is the result of a long work-in-progress phase in which many of you tested it, reported what was broken and told us what was…",
+      "tags": [
+        "AI",
+        "Rhino · Grasshopper"
+      ]
+    },
+    {
+      "id": "archdaily-818f16759e91",
+      "title": "Yvyrupa Cabins for a Hotel in Cerrito / SD+A",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1025046/yvyrupa-cabins-for-a-hotel-in-cerrito-sd-plus-a",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "excerpt": "Yvyrupa. Home of the earth. Cabins for a hotel in Cerrito. The architecture of Yvyrupa seeks to reconnect humanity with its primal surroundings. Inspired by the constructions of…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-484c97e9a01f",
+      "title": "Karyn Olivier creates staircase installation with banned books in Philadelphia",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "excerpt": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-8c8d045408ee",
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "excerpt": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "rhino-9ce98f80d1be",
+      "title": "food4Rhino Webinar: NodePen - New recorded webinar now available!",
+      "source": "McNeel · Rhino Blog",
+      "sourceUrl": "https://blog.rhino3d.com/feeds/posts/default",
+      "url": "https://blog.rhino3d.com/2026/12/food4rhino-webinar-nodepen-run_0102598947.html",
+      "publishedAt": "2026-12-17T13:52:14.827Z",
+      "excerpt": "Latest food4Rhino Webinar now available. Watch it now! Take a moment to learn the difference between AI in Rhino and NodePen, and how they both let you work with Rhino and…",
+      "tags": [
+        "AI",
+        "Rhino · Grasshopper"
+      ]
+    },
+    {
+      "id": "designboom-d0bbf181b0ce",
+      "title": "the decadent art of reclining and the furniture that encourages it",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/decadent-art-reclining-furniture-seating-leisure/",
+      "publishedAt": "2026-12-17T11:50:24.000Z",
+      "excerpt": "a history of reclining furniture explores how design gives us permission to indulge, get comfortable, and linger together.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-9ba577bbd2b0",
+      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+      "publishedAt": "2026-12-17T11:30:00.000Z",
+      "excerpt": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-553a5cbe5634",
+      "title": "designboom readers mark 2026: meet the technology winners voted by our community",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/technology/designboom-readers-mark-2026-technology-winners/",
+      "publishedAt": "2026-12-17T11:25:54.000Z",
+      "excerpt": "after two weeks of public voting, the designboom community has chosen the technology winners of the inaugural designboom readers mark 2026.",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "designboom-7c24f37e180e",
+      "title": "frankfurt rheinmain builds on its world design capital legacy",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/world-design-capital-frankfurt-rheinmain-legacy/",
+      "publishedAt": "2026-12-17T10:55:51.000Z",
+      "excerpt": "five recommendations aim to embed design in public policy, climate adaptation, and everyday life across the region.",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "aecmag-05881ba66ef7",
+      "title": "HP expands range of Build Workspace connected printers",
+      "source": "AEC Magazine",
+      "sourceUrl": "https://aecmag.com/feed/",
+      "url": "https://aecmag.com/hardware/hp-expands-range-of-build-workspace-connected-printers/",
+      "publishedAt": "2026-12-09T18:45:46.000Z",
+      "excerpt": "New Build Connected Edition MFPs deliver on-device app to help bring print and digital drawings closer together",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "aecmag-46c3ae22a870",
+      "title": "HP expands AI workstation range and builds out MCP CAD skills",
+      "source": "AEC Magazine",
+      "sourceUrl": "https://aecmag.com/feed/",
+      "url": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills/",
+      "publishedAt": "2026-12-09T18:45:36.000Z",
+      "excerpt": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "id": "aecmag-e0b9f88502bf",
+      "title": "Chaos acquires Finch to expand into AI-driven architectural design",
+      "source": "AEC Magazine",
+      "sourceUrl": "https://aecmag.com/feed/",
+      "url": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/",
+      "publishedAt": "2026-12-09T15:04:13.000Z",
+      "excerpt": "Chaos plans to integrate generative building design into Enscape in 2027",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    }
+  ]
+}
