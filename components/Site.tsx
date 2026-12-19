@@ -3,6 +3,9 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import Insights from "./Insights";
 import MoteField from "./MoteField";
+import HeroParallax from "./HeroParallax";
+import WorkPopoutStage from "./WorkPopoutStage";
+import DuskParallax from "./DuskParallax";
 import { initReveal } from "./motion-utils";
 import {
   asset,
@@ -10,7 +13,6 @@ import {
   contact,
   disciplines,
   fields,
-  heroImage,
   lab,
   labImage,
   menu,
@@ -109,105 +111,6 @@ export default function Site() {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       if (raf) cancelAnimationFrame(raf);
-    };
-  }, []);
-
-  /* ---------- 레이어 패럴랙스 (히어로·마지막 장면): 마우스 추적 + 드래그(놓으면 제자리) ---------- */
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const els = Array.from(document.querySelectorAll<HTMLElement>("[data-drag]"));
-    type S = {
-      el: HTMLElement;
-      tx: number;
-      ty: number;
-      cx: number;
-      cy: number;
-      drag: boolean;
-      lx: number;
-      ly: number;
-      dx: number;
-      dy: number;
-    };
-    const states: S[] = els.map((el) => ({
-      el,
-      tx: 0,
-      ty: 0,
-      cx: 0,
-      cy: 0,
-      drag: false,
-      lx: 0,
-      ly: 0,
-      dx: 0,
-      dy: 0,
-    }));
-    let raf = 0;
-    const tick = () => {
-      let active = false;
-      for (const s of states) {
-        const gx = Math.max(-1.6, Math.min(1.6, s.tx + s.dx));
-        const gy = Math.max(-1.2, Math.min(1.2, s.ty + s.dy));
-        s.cx += (gx - s.cx) * 0.075;
-        s.cy += (gy - s.cy) * 0.075;
-        if (Math.abs(gx - s.cx) + Math.abs(gy - s.cy) > 0.0015) active = true;
-        s.el.style.setProperty("--mx", s.cx.toFixed(4));
-        s.el.style.setProperty("--my", s.cy.toFixed(4));
-      }
-      raf = active ? requestAnimationFrame(tick) : 0;
-    };
-    const kick = () => {
-      if (!raf) raf = requestAnimationFrame(tick);
-    };
-    const offs: (() => void)[] = [];
-    states.forEach((s) => {
-      const onMove = (e: PointerEvent) => {
-        const r = s.el.getBoundingClientRect();
-        if (s.drag) {
-          s.dx = Math.max(-1.5, s.dx + ((e.clientX - s.lx) / Math.max(1, r.width)) * 5);
-          s.dy = Math.max(-1.1, s.dy + ((e.clientY - s.ly) / Math.max(1, r.height)) * 3.5);
-          s.lx = e.clientX;
-          s.ly = e.clientY;
-          kick();
-          return;
-        }
-        if (e.pointerType === "touch") return;
-        s.tx = (e.clientX / window.innerWidth - 0.5) * 2;
-        s.ty = (e.clientY / window.innerHeight - 0.5) * 2;
-        kick();
-      };
-      const onDown = (e: PointerEvent) => {
-        if (e.pointerType !== "mouse") return;
-        const t = e.target as HTMLElement | null;
-        if (t && t.closest("a,button")) return;
-        s.drag = true;
-        s.lx = e.clientX;
-        s.ly = e.clientY;
-      };
-      const onUp = () => {
-        if (!s.drag) return;
-        s.drag = false;
-        s.dx = 0;
-        s.dy = 0;
-        kick();
-      };
-      const onLeave = () => {
-        s.tx = 0;
-        s.ty = 0;
-        kick();
-      };
-      s.el.addEventListener("pointermove", onMove);
-      s.el.addEventListener("pointerdown", onDown);
-      window.addEventListener("pointerup", onUp);
-      s.el.addEventListener("pointerleave", onLeave);
-      offs.push(() => {
-        s.el.removeEventListener("pointermove", onMove);
-        s.el.removeEventListener("pointerdown", onDown);
-        window.removeEventListener("pointerup", onUp);
-        s.el.removeEventListener("pointerleave", onLeave);
-      });
-    });
-    return () => {
-      if (raf) cancelAnimationFrame(raf);
-      offs.forEach((o) => o());
     };
   }, []);
 
@@ -354,87 +257,8 @@ export default function Site() {
       </div>
 
       <main id="main">
-        {/* ---------- HERO SCENE — 레이어 패럴랙스(마우스·드래그), Rise·Fade·Drift ---------- */}
-        <section className="hero" id="top" data-drag aria-label="광림건축사사무소">
-          <div className="hero-stage" aria-hidden="true">
-            <div className="hero-layer hero-layer--bg">
-              <div className="hero-drift">
-                <img src={asset(heroImage)} alt="" fetchPriority="high" decoding="async" />
-              </div>
-            </div>
-            <div className="hero-layer hero-layer--mist">
-              <span className="mist-band mist-band--a" />
-              <span className="mist-band mist-band--b" />
-            </div>
-            <div className="hero-layer hero-layer--glow" />
-            <div className="hero-layer hero-layer--shade" />
-          </div>
-
-          <div className="hero-inner wrap">
-            <div className="hero-top">
-              <a className="wordmark hero-fade" style={{ "--ad": "0.2s" } as CSSProperties} href="#top" aria-label="광림건축사사무소">
-                <span className="wordmark-en">Kwanglim</span>
-                <span className="wordmark-ko">광림건축사사무소</span>
-              </a>
-              <nav className="bar-nav hero-fade" style={{ "--ad": "0.35s" } as CSSProperties} aria-label="섹션 바로가기">
-                {menu.map(([href, en]) => (
-                  <a key={href} href={href}>
-                    {en}
-                  </a>
-                ))}
-              </nav>
-              <button
-                className="menu-btn hero-fade"
-                style={{ "--ad": "0.5s" } as CSSProperties}
-                type="button"
-                aria-expanded={menuOpen}
-                aria-controls="menu"
-                onClick={() => setMenuOpen(true)}
-              >
-                <span>Menu</span>
-                <span className="menu-ico" aria-hidden="true">
-                  <i />
-                  <i />
-                </span>
-              </button>
-            </div>
-
-            <div className="hero-copy">
-              <p className="hero-ko hero-fade" style={{ "--ad": "1.5s" } as CSSProperties}>
-                제주에서 대지와 구조,
-                <br />
-                사람의 삶을 짓다.
-              </p>
-              <div className="hero-mega-wrap">
-                <h1 className="hero-mega">Kwanglim</h1>
-              </div>
-              <p className="hero-en hero-fade" style={{ "--ad": "1.75s" } as CSSProperties}>
-                <em>Architecture of place, structure &amp; life</em>
-              </p>
-            </div>
-
-            <div className="hero-foot hero-fade" style={{ "--ad": "2s" } as CSSProperties}>
-              <ul className="hero-facts">
-                <li>
-                  <span>01</span>
-                  {regNo}
-                </li>
-                <li>
-                  <span>02</span>
-                  단독주택 · 공동주거 · 근린시설
-                </li>
-                <li>
-                  <span>03</span>
-                  Rhino 9 · Grasshopper · BIM
-                </li>
-              </ul>
-              <a className="hero-scroll" href="#manifesto" aria-label="아래로 스크롤">
-                <span>Scroll</span>
-                <span className="hero-scroll-line" aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* ---------- HERO SCENE — 3단 깊이 레이어 분리 (하늘 + 거대 타이포 + 안개 + 건물 누끼 전경) ---------- */}
+        <HeroParallax menuOpen={menuOpen} onOpenMenu={() => setMenuOpen(true)} regNo={regNo} />
 
         {/* ---------- 01 PRACTICE — Intro + 숫자(SUMMIT intro + facts) ---------- */}
         <section className="section intro" id="manifesto">
@@ -572,29 +396,7 @@ export default function Site() {
                       </span>
                     </div>
 
-                    <button
-                      className="ws-stage"
-                      type="button"
-                      aria-label={`${p.name} 상세 보기`}
-                      onClick={(e) => openModal(p.id, e.currentTarget)}
-                    >
-                      <div className="ws-plate" data-grow>
-                        <div className="ws-img">
-                          <img src={asset(p.img)} alt={p.imgAlt} loading="lazy" decoding="async" />
-                        </div>
-                        <div className="ws-veil" aria-hidden="true" />
-                        <span
-                          className={
-                            "ws-status" + (p.status === "사용승인" ? " is-done" : "")
-                          }
-                        >
-                          {p.status}
-                        </span>
-                        <span className="ws-view" aria-hidden="true">
-                          View project <i>↗</i>
-                        </span>
-                      </div>
-                    </button>
+                    <WorkPopoutStage project={p} onOpen={openModal} />
 
                     <div className="ws-info">
                       <div className="ws-name-wrap" data-reveal-rise style={delay(60)}>
@@ -828,51 +630,37 @@ export default function Site() {
 
         <Insights />
 
-        {/* ---------- 07 CONTACT — 마지막 장면(풀블리드 패럴랙스 + 두 버튼) ---------- */}
-        <section className="contact" id="contact" data-drag data-scene>
-          <div className="contact-stage" aria-hidden="true">
-            <div className="contact-layer contact-layer--bg">
-              <div className="contact-drift">
-                <img src={asset(heroImage)} alt="" loading="lazy" decoding="async" />
+        {/* ---------- 07 CONTACT — 마지막 장면(SUMMIT dusk 3D 깊이 분리 패럴랙스) ---------- */}
+        <DuskParallax>
+          <span className="overline contact-eyebrow" data-reveal>
+            07 — Contact · Jeju · Seogwipo
+          </span>
+          <h2 className="contact-h" data-reveal-rise style={delay(60)}>
+            Start a <em>conversation</em>
+          </h2>
+          <p className="contact-ko" data-reveal style={delay(160)}>
+            <span>제주시와 서귀포시에서 설계·인허가·감리를 직접 수행합니다.</span>{" "}
+            <span>대지와 일정을 알려 주시면 다음 단계를 함께 정리합니다.</span>
+          </p>
+
+          <dl className="contact-list" data-reveal style={delay(240)}>
+            {contact.map(([k, v]) => (
+              <div className="contact-row" key={k}>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
               </div>
-            </div>
-            <div className="contact-layer contact-layer--mist">
-              <span className="mist-band mist-band--a" />
-            </div>
-            <div className="contact-shade" />
+            ))}
+          </dl>
+
+          <div className="contact-actions" data-reveal style={delay(320)}>
+            <a className="btn" href="#projects">
+              프로젝트 다시 보기
+            </a>
+            <a className="link" href="#top">
+              맨 위로 ↑
+            </a>
           </div>
-
-          <div className="contact-inner wrap">
-            <span className="overline contact-eyebrow" data-reveal>
-              07 — Contact · Jeju · Seogwipo
-            </span>
-            <h2 className="contact-h" data-reveal-rise style={delay(60)}>
-              Start a <em>conversation</em>
-            </h2>
-            <p className="contact-ko" data-reveal style={delay(160)}>
-              <span>제주시와 서귀포시에서 설계·인허가·감리를 직접 수행합니다.</span>{" "}
-              <span>대지와 일정을 알려 주시면 다음 단계를 함께 정리합니다.</span>
-            </p>
-
-            <dl className="contact-list" data-reveal style={delay(240)}>
-              {contact.map(([k, v]) => (
-                <div className="contact-row" key={k}>
-                  <dt>{k}</dt>
-                  <dd>{v}</dd>
-                </div>
-              ))}
-            </dl>
-
-            <div className="contact-actions" data-reveal style={delay(320)}>
-              <a className="btn" href="#projects">
-                프로젝트 다시 보기
-              </a>
-              <a className="link" href="#top">
-                맨 위로 ↑
-              </a>
-            </div>
-          </div>
-        </section>
+        </DuskParallax>
       </main>
 
       <footer className="site-foot">

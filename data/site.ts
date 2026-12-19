@@ -20,6 +20,8 @@ export type Project = {
   body: string;
   spec: string[][];
   img: string;
+  frameImg: string;
+  fgImg: string;
   imgAlt: string;
 };
 
@@ -34,6 +36,8 @@ export const projects: Project[] = [
   {
     id: "w1",
     img: "project-doryeon.png",
+    frameImg: "layers/work-w1-frame.png",
+    fgImg: "layers/work-w1-fg.png",
     imgAlt: "제주 돌담과 마당을 품은 2층 모던 단독주택",
     name: "도련일동 단독주택",
     desc: "설계부터 사용승인까지 직접 수행",
@@ -53,6 +57,8 @@ export const projects: Project[] = [
   {
     id: "w2",
     img: "project-seoho.png",
+    frameImg: "layers/work-w2-frame.png",
+    fgImg: "layers/work-w2-fg.png",
     imgAlt: "수평 처마와 목재 루버, 중정을 품은 제주 다세대주택",
     name: "서호동 다세대주택",
     desc: "세 필지에 걸친 3개동 도시형 생활주택",
@@ -73,6 +79,8 @@ export const projects: Project[] = [
   {
     id: "w3",
     img: "hero-jeju.png",
+    frameImg: "layers/work-w3-frame.png",
+    fgImg: "layers/work-w3-fg.png",
     imgAlt: "현무암과 노출 콘크리트, 황혼의 간접 조명이 어우러진 제주 주택",
     name: "동홍동 다세대주택",
     desc: "세대 구성과 주차를 함께 검토한 신축 설계",
@@ -92,6 +100,8 @@ export const projects: Project[] = [
   {
     id: "w4",
     img: "project-cheongdam.png",
+    frameImg: "layers/work-w4-frame.png",
+    fgImg: "layers/work-w4-fg.png",
     imgAlt: "구조가 드러난 미니멀 근린생활시설 1층 로비와 파사드",
     name: "청담동 근린·주거 리모델링",
     desc: "기존 구조를 BIM 모델로 옮겨 가능 범위를 확인",
@@ -111,6 +121,8 @@ export const projects: Project[] = [
   {
     id: "w5",
     img: "lab-atelier.png",
+    frameImg: "layers/work-w5-frame.png",
+    fgImg: "layers/work-w5-fg.png",
     imgAlt: "우드 테이블 위 1:50 백색 건축 모형과 도면, 노트북이 놓인 제주 스튜디오",
     name: "Rhino 9 · Grasshopper 세미나",
     desc: "건축사 대상 실무 세미나와 설계 자동화 연구",

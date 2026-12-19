@@ -3100,3 +3100,438 @@ section#top {
     transition: none;
   }
 }
+
+/* ============================================================
+   v4 3D LAYER PARALLAX & POP-OUT REBUILD (SUMMIT MOTION SPEC)
+   - 히어로 3단(5층) 깊이 분리: 하늘(2400) < 구름(1950) < Kwanglim 타이포(1590) < 사이 안개(1320) < 누끼 건물 전경(1060) < UI(860)
+   - 대표작 5장면 3D 팝아웃: 작은 배경 액자 Grow 40%→100% (1s, startsAt 0s) + 누끼 건물 본체 Rise Y320 (1.6s, startsAt 0.5s)
+   - 마지막 Contact 장면: SUMMIT dusk.html 깊이 분리 패럴랙스 (Orbit 10%, Spacing 100%)
+   ============================================================ */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- HERO 3D LAYERED STAGE ---------- */
+
+.hero-3d {
+  position: relative;
+  height: 100svh;
+  min-height: 660px;
+  max-height: 1120px;
+  overflow: hidden;
+  background: #0c0b0a;
+  color: var(--ink);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.hero-3d.is-dragging {
+  cursor: grabbing;
+}
+
+.hero-3d .hero-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-3d .hero-layer {
+  position: absolute;
+  inset: 0;
+  will-change: transform, opacity;
+  transform-origin: center center;
+}
+
+/* L0 하늘 배경 (맨 뒤) */
+.hero-layer--sky {
+  z-index: 1;
+}
+
+.hero-layer--sky img,
+.hero-layer--fg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 54%;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* L1 뒤 안개/구름 (하늘과 타이포 사이, Loop Drift) */
+.hero-layer--mist-back {
+  z-index: 2;
+  overflow: visible;
+}
+
+/* L2 Kwanglim 거대 타이포 (하늘 앞, 누끼 건물 뒤!) */
+.hero-layer--typo {
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: clamp(78px, 13.5vh, 170px);
+  pointer-events: none;
+}
+
+.hero-mega-3d {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(92px, 21.8vw, 332px);
+  line-height: 0.84;
+  letter-spacing: -0.025em;
+  color: #f5efe3;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    0 14px 64px rgba(10, 12, 18, 0.45),
+    0 2px 18px rgba(10, 12, 18, 0.35);
+}
+
+/* L3 사이 안개/해무 (타이포 앞, 건물 뒤 — 입체 대기감) */
+.hero-layer--mist-mid {
+  z-index: 4;
+  overflow: visible;
+}
+
+.hero-cloud {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  filter: blur(42px);
+  border-radius: 50%;
+}
+
+.hero-cloud--a {
+  left: -14%;
+  top: 22%;
+  width: 58%;
+  height: 30%;
+  background: radial-gradient(50% 55% at 50% 50%, rgba(214, 198, 178, 0.2), transparent 72%);
+}
+
+.hero-cloud--b {
+  right: -12%;
+  top: 18%;
+  width: 54%;
+  height: 28%;
+  background: radial-gradient(50% 55% at 50% 50%, rgba(182, 194, 214, 0.18), transparent 72%);
+}
+
+.hero-cloud--c {
+  left: 6%;
+  top: 34%;
+  width: 66%;
+  height: 24%;
+  background: radial-gradient(52% 55% at 50% 50%, rgba(232, 198, 156, 0.16), transparent 72%);
+}
+
+.hero-cloud--d {
+  right: -6%;
+  top: 40%;
+  width: 52%;
+  height: 22%;
+  background: radial-gradient(50% 55% at 50% 50%, rgba(202, 186, 170, 0.14), transparent 72%);
+}
+
+/* L4 누끼 딴 건물 전경 투명 PNG (글자 앞을 확실히 겹쳐서 튀어나옴!) */
+.hero-layer--fg {
+  z-index: 5;
+}
+
+/* 상·하단 UI 가독성용 은은한 비네팅 (중앙 건물·글자는 맑게 유지) */
+.hero-layer--vignette {
+  z-index: 6;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 8, 7, 0.46) 0%,
+      rgba(8, 8, 7, 0) 20%,
+      rgba(8, 8, 7, 0) 68%,
+      rgba(8, 8, 7, 0.86) 100%
+    );
+}
+
+/* L5 최전경 UI */
+.hero-3d .hero-inner {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.hero-3d .hero-inner a,
+.hero-3d .hero-inner button {
+  pointer-events: auto;
+}
+
+.hero-side-copy {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: auto;
+  margin-bottom: clamp(18px, 3.2vh, 36px);
+  will-change: transform;
+}
+
+.hero-side-left {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(18px, 1.9vw, 28px);
+  line-height: 1.38;
+  letter-spacing: -0.015em;
+  color: rgba(246, 242, 233, 0.94);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.72);
+  word-break: keep-all;
+}
+
+.hero-side-right {
+  margin: 0;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(243, 239, 230, 0.86);
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.75);
+}
+
+.hero-drag-hint {
+  margin-top: 8px;
+  font-style: normal;
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  color: var(--accent-soft);
+  opacity: 0.9;
+}
+
+.hero-3d .hero-foot {
+  transform: none;
+}
+
+/* ---------- SELECTED WORKS: 5 SCENES 3D POP-OUT STAGE ---------- */
+
+.ws-frame {
+  width: min(100%, 1160px);
+  margin: 0 auto;
+}
+
+.ws-popout-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 8px auto 0;
+  overflow: visible;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  outline-offset: 6px;
+}
+
+.ws-popout-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.ws-pop-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transform-origin: center center;
+}
+
+.ws-pop-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* L1 작은 하늘/배경 액자 (뒤쪽) */
+.ws-pop-layer--frame {
+  z-index: 1;
+}
+
+/* L2 누끼 딴 건물 본체 투명 PNG (앞쪽 — 액자 프레임 밖으로 뚫고 솟아오름) */
+.ws-pop-layer--fg {
+  z-index: 2;
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.55));
+}
+
+.ws-popout-stage .ws-status {
+  z-index: 6;
+  top: 12px;
+  right: 12px;
+}
+
+.ws-popout-stage .ws-view {
+  z-index: 6;
+  top: 12px;
+  left: 12px;
+  bottom: auto;
+  padding: 7px 12px;
+  background: rgba(12, 11, 10, 0.72);
+  border: 1px solid rgba(243, 239, 230, 0.24);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.ws-popout-stage:hover .ws-view,
+.ws-popout-stage:focus-visible .ws-view {
+  opacity: 1;
+  transform: none;
+}
+
+.ws-popout-stage:hover + .ws-info .ws-name {
+  color: var(--accent-soft);
+}
+
+.work-scene .ws-info {
+  margin-top: clamp(-32px, -2vw, -10px);
+  z-index: 5;
+}
+
+/* ---------- 07 CONTACT: SUMMIT DUSK 3D DEPTH PARALLAX ---------- */
+
+.contact-3d {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.contact-3d.is-dragging {
+  cursor: grabbing;
+}
+
+.contact-layer--sky {
+  z-index: 1;
+}
+
+.contact-3d .contact-layer--mist {
+  z-index: 2;
+}
+
+.contact-layer--fg {
+  z-index: 3;
+}
+
+.contact-layer--sky img,
+.contact-layer--fg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 56%;
+  filter: brightness(0.76) saturate(0.95);
+  pointer-events: none;
+}
+
+.contact-3d .contact-shade {
+  z-index: 4;
+}
+
+.contact-3d .contact-inner {
+  z-index: 6;
+}
+
+/* ---------- RESPONSIVE TUNING FOR 3D SCENES ---------- */
+
+@media (max-width: 960px) {
+  .hero-layer--typo {
+    padding-top: clamp(92px, 16vh, 175px);
+  }
+
+  .hero-mega-3d {
+    font-size: clamp(78px, 21vw, 180px);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-3d {
+    min-height: 620px;
+    max-height: 920px;
+  }
+
+  /* 모바일 세로 화면에서는 노출 콘크리트 건물 매스가 중앙에 오도록 수평 포지션 정밀 보정 */
+  .hero-layer--sky img,
+  .hero-layer--fg img {
+    object-position: 43% 52%;
+  }
+
+  /* 건물 지붕(화면 약 33% 지점)이 Kwanglim 글자 하단~중단 앞을 뚜렷하게 가로지르도록 배치 */
+  .hero-layer--typo {
+    padding-top: clamp(166px, 25.5vh, 236px);
+  }
+
+  .hero-mega-3d {
+    font-size: clamp(72px, 22.4vw, 118px);
+    line-height: 0.86;
+  }
+
+  .hero-side-copy {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .hero-side-left {
+    font-size: 18px;
+  }
+
+  .hero-side-right {
+    align-items: flex-start;
+    text-align: left;
+    font-size: 10px;
+  }
+
+  .ws-popout-stage {
+    aspect-ratio: 16 / 10;
+  }
+
+  .ws-popout-stage .ws-status {
+    top: 4px;
+    right: 4px;
+  }
+
+  .ws-popout-stage .ws-view {
+    display: none;
+  }
+
+  .work-scene .ws-info {
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-3d .hero-layer,
+  .ws-pop-layer,
+  .contact-3d .contact-layer {
+    transition: none;
+  }
+}
+
