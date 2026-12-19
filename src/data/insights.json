@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:46:04.605Z",
+  "generatedAt": "2026-12-19T22:52:21.256Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,140 @@
   ],
   "items": [
     {
+      "id": "archdaily-7969850c0313",
+      "title": "RF House / Sommet + Enciam",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1025257/rf-house-sommet-plus-enciam",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "excerpt": "The RF House is located in a gated community in Porongo, Santa Cruz-Bolivia. The project was designed based on the existing vegetation on the site, which is why it consists of two…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-5a1ed0bae4cd",
+      "title": "Newkid's Toronto office features a 24-foot-long table",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "excerpt": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-7d2856a5ba15",
+      "title": "Private Clinic in Anif / Steiner Architecture",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "excerpt": "Besides the task of designing a clinic, finding an idiom that was fitting to this town on the outskirts of Salzburg was the primary challenge here. The result is still a little…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-0a6f3c1edba3",
+      "title": "Julião Sarmento Pavilion / Carrilho da Graça Arquitectos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190528/juliao-sarmento-pavilion-carrilho-da-graca-arquitectos",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "excerpt": "The Julião Sarmento Pavilion, Lisbon’s new contemporary art center, was designed to house the private collection of one of Portugal’s most internationally renowned artists. The…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-c8e42cfe19e9",
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "excerpt": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre.",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-1649fb604faa",
+      "title": "An Open Archive / Studio Puglisi",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190299/an-open-archive-studio-puglisi",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "excerpt": "Designed by Studio Puglisi for the fourth edition of the travelling exhibition «Architecture of Memory – Recollecting Spaces», the installation transforms the ground floor of…",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-dff8ef55f491",
+      "title": "The top 10 home interiors of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "excerpt": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-91857a84d3a8",
+      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+      "publishedAt": "2026-12-19T08:45:15.000Z",
+      "excerpt": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear…",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-f47eea31d7f7",
+      "title": "Beyond the Finished Room: Five Interior Design Threads of 2026",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026",
+      "publishedAt": "2026-12-19T07:30:00.000Z",
+      "excerpt": "In an apartment in Vigo, sliding partitions allow bedrooms to merge or separate according to the changing routines of domestic life. Elsewhere, an existing interior is carefully…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-35c3a7918dea",
+      "title": "Casolare B / arcangeli studio",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190154/casolare-b-arcangeli-studio",
+      "publishedAt": "2026-12-19T06:00:00.000Z",
+      "excerpt": "This project focuses on the restoration of a historic residential complex in Case Soldi, Pistoia, redefining an identity previously compromised by incongruous later additions. The…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-ce4850dee48b",
+      "title": "This week we launched our review of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/",
+      "publishedAt": "2026-12-19T06:00:00.000Z",
+      "excerpt": "This week on Dezeen, we started rounding up all the best stories and projects on Dezeen this year for our 2026 review.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
       "id": "designboom-f56a12fa0ac4",
       "title": "TOP 10 installations of 2026",
       "source": "designboom",
@@ -77,18 +211,6 @@
       ]
     },
     {
-      "id": "archdaily-c19206a6ce0a",
-      "title": "Gran Colombiano Park / DARP - De Arquitectura y Paisaje",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
-      "publishedAt": "2026-12-18T19:00:00.000Z",
-      "excerpt": "The Gran Colombiano Park is a heritage-listed site comprising four Assets of Cultural Interest (BIC) of national significance, the highest level of preservation established by the…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
       "id": "dezeen-9e645bdef097",
       "title": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
       "source": "Dezeen",
@@ -98,66 +220,6 @@
       "excerpt": "JPG.Arq has completed a lake house using timber and corrugated metal on the shores of the Itupararanga Reservoir in Ibiúna, São Paulo, Brazil.",
       "tags": [
         "Sustainability",
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-ffb5623649e2",
-      "title": "Mirante Annex / Siqueira + Azul Arquitetura",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "excerpt": "The proposed annex emerges as a space that merges body and soul. The architectural composition, in harmony with its surroundings and integrated with nature, seeks to foster an…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-650d3162d59b",
-      "title": "Villas Rosavento TH / TARA Arquitectura",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "excerpt": "Rosavento is located on the oceanfront, along the coast of San Benito, Yucatán, and stems from a sensitive interpretation of the intangible elements that define a territory's…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "dezeen-f6415c2dd97b",
-      "title": "Complete our 2026 audience survey for the chance to win a cash prize",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/2026-audience-survey/",
-      "publishedAt": "2026-12-18T14:30:00.000Z",
-      "excerpt": "We want to hear from our readers! Take part in our 2026 audience survey for the chance to win a cash prize of £250.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-03cbd87422be",
-      "title": "Dezeen Showroom's 10 most popular products of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "excerpt": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers. The selection…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-7cd22018a2c8",
-      "title": "Sacavém Building / ÔCO",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190234/sacavem-building-oco",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "excerpt": "Designed during the Covid-19 pandemic, this residential building in Sacavém treats the balcony as an extra room, a working, planted outdoor space for every home.",
-      "tags": [
         "Housing"
       ]
     },
@@ -174,18 +236,6 @@
       ]
     },
     {
-      "id": "archdaily-fb41e2b5c084",
-      "title": "Waterview House / The Ranch Mine",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "excerpt": "Every lake house has a patio on the water. The chairs face the lake and everyone spends the summer looking at the view. The catch is that every neighbor is doing the same thing…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
       "id": "designboom-c3775a85981c",
       "title": "angela cappetta photographs wedding rituals and the unruly pleasures of gathering",
       "source": "designboom",
@@ -198,18 +248,6 @@
       ]
     },
     {
-      "id": "dezeen-dedfbaad0a83",
-      "title": "PUP Architects creates self-designed studio in wood-clad shipping container",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "excerpt": "London studio PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney, finishing it with a palette of reclaimed materials.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
       "id": "designboom-ad65d42f6bec",
       "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
       "source": "designboom",
@@ -219,42 +257,6 @@
       "excerpt": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing…",
       "tags": [
         "Sustainability"
-      ]
-    },
-    {
-      "id": "designboom-dfd949a80118",
-      "title": "designboom readers mark 2026: meet the art winners voted by our community",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
-      "publishedAt": "2026-12-18T10:55:16.000Z",
-      "excerpt": "the designboom community voted for their favorites among nine art nominees, all shared by our readers and published over the past year.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-33e75f11fce9",
-      "title": "The top 10 staircases of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/top-staircases-2026-review/",
-      "publishedAt": "2026-12-18T10:20:00.000Z",
-      "excerpt": "A kilometre-long external staircase, a helical staircase and a \"caterpillar\" staircase are among the 10 staircases of the year in our 2026 review.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-029344c81ddd",
-      "title": "Hortensia Herrero Art Center / ERRE",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1013611/hortensia-herrero-art-center-erre-arquitectura",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "excerpt": "The Hortensia Herrero Art Centre is located in the former Valeriola Palace in the city of Valencia, Spain, an emblematic Baroque-style building dating back to the 17th century…",
-      "tags": [
-        "Architecture"
       ]
     },
     {
