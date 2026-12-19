@@ -52,9 +52,11 @@ const delay = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
 function formatDate(iso: string) {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return "";
-  const y = d.getFullYear();
-  const m = ("0" + (d.getMonth() + 1)).slice(-2);
-  const day = ("0" + d.getDate()).slice(-2);
+  // 서버 빌드(UTC)와 브라우저(KST)가 같은 날짜를 그리도록 KST(UTC+9) 기준으로 고정한다
+  const kst = new Date(d.getTime() + 9 * 3600 * 1000);
+  const y = kst.getUTCFullYear();
+  const m = ("0" + (kst.getUTCMonth() + 1)).slice(-2);
+  const day = ("0" + kst.getUTCDate()).slice(-2);
   return `${y}.${m}.${day}`;
 }
 
