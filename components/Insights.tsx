@@ -1,8 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import insightsData from "@/src/data/insights.json";
 import seminarData from "@/src/data/seminar-notes.json";
+import { initReveal } from "./motion-utils";
 
 type InsightItem = {
   id: string;
@@ -46,6 +47,8 @@ const STEP = 9;
 
 const pad2 = (n: number) => ("0" + n).slice(-2);
 
+const delay = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
+
 function formatDate(iso: string) {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return "";
@@ -71,6 +74,11 @@ export default function Insights() {
   const [tag, setTag] = useState("all");
   const [shown, setShown] = useState(STEP);
 
+  useEffect(() => {
+    const clean = initReveal();
+    return () => clean();
+  }, [tag, shown]);
+
   const tagList = useMemo(() => {
     const count = new Map<string, number>();
     for (const it of items) {
@@ -95,7 +103,7 @@ export default function Insights() {
     <section className="section insights" id="insights">
       <div className="wrap">
         <div className="sec-head">
-          <div className="sec-head-top">
+          <div className="sec-head-top" data-reveal>
             <span>06 — Insights &amp; Seminar Notes</span>
             <span>{pad2(items.length)} Articles</span>
           </div>
@@ -103,7 +111,7 @@ export default function Insights() {
             <h2 className="sec-display" data-reveal>
               Architecture <em>&amp; AI</em>
             </h2>
-            <p className="sec-note" data-reveal>
+            <p className="sec-note" data-reveal style={delay(120)}>
               공개 매체의 최신 건축·기술 기사를 매일 자동으로 모아, 원문 링크와 함께 싣습니다.
             </p>
           </div>
@@ -115,7 +123,7 @@ export default function Insights() {
           노트는 원문 대신 사무소의 정리만 이 자리에 게시합니다.
         </p>
 
-        <div className="ins-filters" role="tablist" aria-label="인사이트 태그로 거르기">
+        <div className="ins-filters" role="tablist" aria-label="인사이트 태그로 거르기" data-reveal>
           <button
             className={"ins-filter" + (tag === "all" ? " is-on" : "")}
             type="button"
@@ -157,7 +165,8 @@ export default function Insights() {
                 <article
                   className="ins-card"
                   key={it.id}
-                  style={{ animationDelay: `${(i % STEP) * 35}ms` }}
+                  data-reveal
+                  style={delay((i % STEP) * 45)}
                 >
                   <div className="ins-card-top">
                     <span className="ins-badge">{it.source}</span>
@@ -218,7 +227,9 @@ export default function Insights() {
 
       <div className="wrap ins-seminar-wrap">
         <div className="ins-subhead">
-          <span className="overline">Seminar Notes</span>
+          <span className="overline" data-reveal>
+            Seminar Notes
+          </span>
           <h3 className="ins-seminar-title" data-reveal>
             세미나 <em>노트</em>
           </h3>
@@ -233,7 +244,8 @@ export default function Insights() {
             <article
               className={"note-card" + (n.status === "upcoming" ? " is-upcoming" : "")}
               key={n.id}
-              style={{ animationDelay: `${i * 80}ms` }}
+              data-reveal
+              style={delay(i * 110)}
             >
               <div className="note-top">
                 <span className="note-pub">{n.publication}</span>
