@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:27:26.161Z",
+  "generatedAt": "2026-12-19T02:46:04.605Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -74,6 +74,18 @@
       "tags": [
         "Technology",
         "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-c19206a6ce0a",
+      "title": "Gran Colombiano Park / DARP - De Arquitectura y Paisaje",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "excerpt": "The Gran Colombiano Park is a heritage-listed site comprising four Assets of Cultural Interest (BIC) of national significance, the highest level of preservation established by the…",
+      "tags": [
+        "Architecture"
       ]
     },
     {
@@ -241,18 +253,6 @@
       "url": "https://www.archdaily.com/1013611/hortensia-herrero-art-center-erre-arquitectura",
       "publishedAt": "2026-12-18T10:00:00.000Z",
       "excerpt": "The Hortensia Herrero Art Centre is located in the former Valeriola Palace in the city of Valencia, Spain, an emblematic Baroque-style building dating back to the 17th century…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-b20daa48a40c",
-      "title": "The Most Anticipated Architecture Projects of 2027",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190188/the-most-anticipated-architecture-projects-of-2027",
-      "publishedAt": "2026-12-18T07:30:00.000Z",
-      "excerpt": "As 2026 draws to a close, the architecture world is already looking ahead to a new year of significant cultural institutions, public buildings, and large-scale urban developments…",
       "tags": [
         "Architecture"
       ]
