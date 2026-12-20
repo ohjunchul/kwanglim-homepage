@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:52:21.256Z",
+  "generatedAt": "2026-12-20T23:12:49.997Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,15 +40,139 @@
   ],
   "items": [
     {
-      "id": "archdaily-7969850c0313",
-      "title": "RF House / Sommet + Enciam",
+      "id": "archdaily-c520c18531af",
+      "title": "Pavilion of Memory / Sthapotik",
       "source": "ArchDaily",
       "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1025257/rf-house-sommet-plus-enciam",
-      "publishedAt": "2026-12-19T16:00:00.000Z",
-      "excerpt": "The RF House is located in a gated community in Porongo, Santa Cruz-Bolivia. The project was designed based on the existing vegetation on the site, which is why it consists of two…",
+      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik",
+      "publishedAt": "2026-12-20T17:00:00.000Z",
+      "excerpt": "Chandpur Residence is a climate-responsive emotionally attach retirement home holding root memories that reinterprets traditional Bengali domestic architecture through a…",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-eaa561d3d60b",
+      "title": "Mezquite Apartments / VOID Studio",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "excerpt": "In a central, long-established neighborhood of Chihuahua City, houses built for a single family are changing hands. New families are moving in, young couples, people coming back…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "designboom-855dad5ac305",
+      "title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+      "publishedAt": "2026-12-20T15:15:12.000Z",
+      "excerpt": "working between paris and normandy, the french artist uses gelatin, flowers, found objects and edible materials to create installations and culinary performances inspired by…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-0d98e0abdb14",
+      "title": "Bossa Building / ARCHITECTS OFFICE",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190575/bossa-building-architects-office",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "excerpt": "The Bossa Building is born from a direct volumetric gesture: the tower shifts to bypass the mass of the neighboring building and open up views toward the ocean. From this…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-cb16047becc8",
+      "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "excerpt": "Japanese studio IGArchitects has arranged a family home on a compact site in Tokyo as a series of overlapping boxes to accommodate two grand pianos, a car parking space and a…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-947199825b93",
+      "title": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh",
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "excerpt": "The new Nestlé Germany headquarters, named the \"Kreisler Frankfurt,\" represents contemporary and environmentally responsible corporate architecture at the southern gateway to…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-1b818aecc250",
+      "title": "The top 10 houses of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/20/top-houses-2026/",
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "excerpt": "Next in our review of 2026, feast your eyes on our roundup of the most remarkable houses published on Dezeen this year.",
       "tags": [
         "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-9ad3284aa928",
+      "title": "A Year of Climate Extremes: Designing for Resilience in 2026",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
+      "publishedAt": "2026-12-20T07:30:00.000Z",
+      "excerpt": "As extreme heat, flooding, prolonged drought, and wildfires place increasing pressure on the built environment, architects are confronted with the limits of environmental control…",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "designboom-0caae1a23201",
+      "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+      "publishedAt": "2026-12-20T06:45:10.000Z",
+      "excerpt": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-47135dce4288",
+      "title": "AUGUST Bakery & Espresso Bar / anna podroužková architekti",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti",
+      "publishedAt": "2026-12-20T06:00:00.000Z",
+      "excerpt": "Set in the heart of Prague, the interior of August Bakery & Espresso Bar builds on the contrast between a historic vaulted space stripped back to its structural core and two…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-90276587371f",
+      "title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
+      "publishedAt": "2026-12-20T06:00:00.000Z",
+      "excerpt": "Local studio Batek Architekten has overhauled a \"gutted space\" in Berlin, creating a tactile, contemporary interior with touches that nod to historic apartments in the city.",
+      "tags": [
+        "Housing",
+        "Practice"
       ]
     },
     {
@@ -64,30 +188,6 @@
       ]
     },
     {
-      "id": "archdaily-7d2856a5ba15",
-      "title": "Private Clinic in Anif / Steiner Architecture",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "excerpt": "Besides the task of designing a clinic, finding an idiom that was fitting to this town on the outskirts of Salzburg was the primary challenge here. The result is still a little…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-0a6f3c1edba3",
-      "title": "Julião Sarmento Pavilion / Carrilho da Graça Arquitectos",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190528/juliao-sarmento-pavilion-carrilho-da-graca-arquitectos",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "excerpt": "The Julião Sarmento Pavilion, Lisbon’s new contemporary art center, was designed to house the private collection of one of Portugal’s most internationally renowned artists. The…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
       "id": "dezeen-c8e42cfe19e9",
       "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
       "source": "Dezeen",
@@ -95,18 +195,6 @@
       "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
       "publishedAt": "2026-12-19T11:00:00.000Z",
       "excerpt": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-1649fb604faa",
-      "title": "An Open Archive / Studio Puglisi",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190299/an-open-archive-studio-puglisi",
-      "publishedAt": "2026-12-19T10:00:00.000Z",
-      "excerpt": "Designed by Studio Puglisi for the fourth edition of the travelling exhibition «Architecture of Memory – Recollecting Spaces», the installation transforms the ground floor of…",
       "tags": [
         "Practice"
       ]
@@ -137,43 +225,6 @@
       ]
     },
     {
-      "id": "archdaily-f47eea31d7f7",
-      "title": "Beyond the Finished Room: Five Interior Design Threads of 2026",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026",
-      "publishedAt": "2026-12-19T07:30:00.000Z",
-      "excerpt": "In an apartment in Vigo, sliding partitions allow bedrooms to merge or separate according to the changing routines of domestic life. Elsewhere, an existing interior is carefully…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-35c3a7918dea",
-      "title": "Casolare B / arcangeli studio",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190154/casolare-b-arcangeli-studio",
-      "publishedAt": "2026-12-19T06:00:00.000Z",
-      "excerpt": "This project focuses on the restoration of a historic residential complex in Case Soldi, Pistoia, redefining an identity previously compromised by incongruous later additions. The…",
-      "tags": [
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-ce4850dee48b",
-      "title": "This week we launched our review of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/",
-      "publishedAt": "2026-12-19T06:00:00.000Z",
-      "excerpt": "This week on Dezeen, we started rounding up all the best stories and projects on Dezeen this year for our 2026 review.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
       "id": "designboom-f56a12fa0ac4",
       "title": "TOP 10 installations of 2026",
       "source": "designboom",
@@ -181,18 +232,6 @@
       "url": "https://www.designboom.com/art/top-10-installations-2026/",
       "publishedAt": "2026-12-18T21:35:32.000Z",
       "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-d7b637b55a0d",
-      "title": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/",
-      "publishedAt": "2026-12-18T21:00:00.000Z",
-      "excerpt": "International natural stone, tile and wood brand Arca has launched The Woodshop, its new brand dedicated to architectural wood, offering a curated selection of hardwoods from…",
       "tags": [
         "Architecture"
       ]
@@ -211,19 +250,6 @@
       ]
     },
     {
-      "id": "dezeen-9e645bdef097",
-      "title": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/",
-      "publishedAt": "2026-12-18T18:10:42.000Z",
-      "excerpt": "JPG.Arq has completed a lake house using timber and corrugated metal on the shores of the Itupararanga Reservoir in Ibiúna, São Paulo, Brazil.",
-      "tags": [
-        "Sustainability",
-        "Housing"
-      ]
-    },
-    {
       "id": "designboom-354acd0083dd",
       "title": "TOP 10 cars of 2026",
       "source": "designboom",
@@ -233,30 +259,6 @@
       "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the…",
       "tags": [
         "Technology"
-      ]
-    },
-    {
-      "id": "designboom-c3775a85981c",
-      "title": "angela cappetta photographs wedding rituals and the unruly pleasures of gathering",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere/",
-      "publishedAt": "2026-12-18T11:50:33.000Z",
-      "excerpt": "an unpublished archive of documentary photographs looks beyond the wedding ceremony to the intimate gestures, family dynamics, and spontaneous encounters that bring people…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-ad65d42f6bec",
-      "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
-      "publishedAt": "2026-12-18T11:20:04.000Z",
-      "excerpt": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing…",
-      "tags": [
-        "Sustainability"
       ]
     },
     {
