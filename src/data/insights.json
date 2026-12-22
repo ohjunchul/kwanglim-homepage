@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:12:49.997Z",
+  "generatedAt": "2026-12-22T02:00:13.500Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,29 +40,197 @@
   ],
   "items": [
     {
-      "id": "archdaily-c520c18531af",
-      "title": "Pavilion of Memory / Sthapotik",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik",
-      "publishedAt": "2026-12-20T17:00:00.000Z",
-      "excerpt": "Chandpur Residence is a climate-responsive emotionally attach retirement home holding root memories that reinterprets traditional Bengali domestic architecture through a…",
+      "id": "designboom-d3fdaa52a906",
+      "title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
+      "publishedAt": "2026-12-21T21:35:56.000Z",
+      "excerpt": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026.",
       "tags": [
-        "Sustainability",
         "Housing"
       ]
     },
     {
-      "id": "archdaily-eaa561d3d60b",
-      "title": "Mezquite Apartments / VOID Studio",
+      "id": "archdaily-4ca09524b5a0",
+      "title": "Guido House / MASA + BA",
       "source": "ArchDaily",
       "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "excerpt": "In a central, long-established neighborhood of Chihuahua City, houses built for a single family are changing hands. New families are moving in, young couples, people coming back…",
+      "url": "https://www.archdaily.com/1190689/guido-house-masa-plus-ba",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "excerpt": "From structural rigor to functional freedom - Guido House is a single-family residence located in a suburban area of the Vicente López municipality, in the town of Carapachay…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-d5b53107e1e3",
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "excerpt": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Celsius Ovens by Asko Among Swedish…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-51fea7276e57",
+      "title": "Ten houses that \"harness the potential of nature\" in the Pacific Northwest",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/new-northwest-architecture-book-lauren-gallow/",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "excerpt": "New Northwest: Residential Architecture in the Evergreen State showcases the lineage of the particular craft-centric modernism of the region.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-354acd0083dd",
+      "title": "the best car designs of 2026: from electric concepts to supercars",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
+      "publishedAt": "2026-12-21T17:22:42.000Z",
+      "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the…",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "archdaily-353b7d05561b",
+      "title": "Baroneza House / Studio Arthur Casas",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190511/baroneza-house-studio-arthur-casas",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "excerpt": "With a forest in the background and the horizon ahead, Casa Baroneza is built based on a careful reading of the topography of a sloping terrain. Designed in the Quinta da Baroneza…",
       "tags": [
         "Housing",
         "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-568961940a8e",
+      "title": "El Jaguar Park / Colectivo C733",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190658/el-jaguar-park-colectivo-c733",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "excerpt": "El Jaguar Park (Parque El Jaguar) emerged as a response to the rapid urban growth of Tulum and the growing pressure it exerts on one of the territories of greatest natural and…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-446ed189c9d3",
+      "title": "Cortegaça Funeral Chapel / L.M.C.O. - Arquitetura & Design",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design",
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "excerpt": "This project allowed the creation of a new centrality, granting the main church its proper urban character and well-deservedprominence, thereby enhancing this entire area of…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-9241ecb5d186",
+      "title": "Théâtre de Verdure / Lemay",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190499/theatre-de-verdure-lemay",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "excerpt": "Since 1956, the Théâtre de Verdure has been a fixture of Montréal's cultural landscape, bringing outdoor performances to the heart of La Fontaine Park. Following its closure in…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-bdbebac1be86",
+      "title": "Steel-clad home in Melbourne deliberately \"gives little to the street\"",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/",
+      "publishedAt": "2026-12-21T11:30:00.000Z",
+      "excerpt": "A corrugated metal facade encloses this pared-back family home in Melbourne, designed by New York studio Sorenson Office and Partners and local practice WithWarmth Studio.",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-f63cade73ebd",
+      "title": "Micro launches \"world's smallest SUV\"",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "excerpt": "The manufacturer behind the viral Microlino bubble car has unveiled an equally tiny, electric SUV that combines four-wheel drive with a diminutive length of just under three…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-1de51218c463",
+      "title": "Agrosys / Espírito Santo Arquitetos Associados",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/871249/agrosys-espirito-santo-arquitetos-associados",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "excerpt": "Developed for a software company, the Project was based in a old computer monitor. Located between the Projected street L, corner to Eugênio de Bona Castelan and Meleiro streets…",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "dezeen-048b05a42b0b",
+      "title": "Populous unveils first new Saudi World Cup stadium",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "excerpt": "Populous has completed the 47,000-seat Aramco Stadium in Al Khobar, Saudi Arabia, ahead of the 2034 FIFA World Cup and the upcoming 2027 AFC Asian Cup.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-4f11272b2a88",
+      "title": "The best interiors of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "excerpt": "Continuing our review of the year, Dezeen editorial team have each picked the interior that most caught their attention in 2026.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-c057f5c749e3",
+      "title": "designboom readers mark 2026: meet the design winners voted by our community",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/designboom-readers-mark-2026-design-winners/",
+      "publishedAt": "2026-12-21T09:20:50.000Z",
+      "excerpt": "two lamps and a sofa make up this year's winners, each starting from its material.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-0017c155fb99",
+      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
+      "publishedAt": "2026-12-21T07:15:06.000Z",
+      "excerpt": "tato architects splits the family house into two diagonally offset volumes, making room for gardens and daylight.",
+      "tags": [
+        "Housing"
       ]
     },
     {
@@ -78,67 +246,6 @@
       ]
     },
     {
-      "id": "archdaily-0d98e0abdb14",
-      "title": "Bossa Building / ARCHITECTS OFFICE",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190575/bossa-building-architects-office",
-      "publishedAt": "2026-12-20T13:00:00.000Z",
-      "excerpt": "The Bossa Building is born from a direct volumetric gesture: the tower shifts to bypass the mass of the neighboring building and open up views toward the ocean. From this…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-cb16047becc8",
-      "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
-      "publishedAt": "2026-12-20T11:00:00.000Z",
-      "excerpt": "Japanese studio IGArchitects has arranged a family home on a compact site in Tokyo as a series of overlapping boxes to accommodate two grand pianos, a car parking space and a…",
-      "tags": [
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-947199825b93",
-      "title": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh",
-      "publishedAt": "2026-12-20T10:00:00.000Z",
-      "excerpt": "The new Nestlé Germany headquarters, named the \"Kreisler Frankfurt,\" represents contemporary and environmentally responsible corporate architecture at the southern gateway to…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-1b818aecc250",
-      "title": "The top 10 houses of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/20/top-houses-2026/",
-      "publishedAt": "2026-12-20T10:00:00.000Z",
-      "excerpt": "Next in our review of 2026, feast your eyes on our roundup of the most remarkable houses published on Dezeen this year.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-9ad3284aa928",
-      "title": "A Year of Climate Extremes: Designing for Resilience in 2026",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
-      "publishedAt": "2026-12-20T07:30:00.000Z",
-      "excerpt": "As extreme heat, flooding, prolonged drought, and wildfires place increasing pressure on the built environment, architects are confronted with the limits of environmental control…",
-      "tags": [
-        "Sustainability"
-      ]
-    },
-    {
       "id": "designboom-0caae1a23201",
       "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
       "source": "designboom",
@@ -148,117 +255,6 @@
       "excerpt": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis.",
       "tags": [
         "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-47135dce4288",
-      "title": "AUGUST Bakery & Espresso Bar / anna podroužková architekti",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti",
-      "publishedAt": "2026-12-20T06:00:00.000Z",
-      "excerpt": "Set in the heart of Prague, the interior of August Bakery & Espresso Bar builds on the contrast between a historic vaulted space stripped back to its structural core and two…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-90276587371f",
-      "title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-      "publishedAt": "2026-12-20T06:00:00.000Z",
-      "excerpt": "Local studio Batek Architekten has overhauled a \"gutted space\" in Berlin, creating a tactile, contemporary interior with touches that nod to historic apartments in the city.",
-      "tags": [
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-5a1ed0bae4cd",
-      "title": "Newkid's Toronto office features a 24-foot-long table",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
-      "publishedAt": "2026-12-19T16:00:00.000Z",
-      "excerpt": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-c8e42cfe19e9",
-      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-dff8ef55f491",
-      "title": "The top 10 home interiors of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-      "publishedAt": "2026-12-19T10:00:00.000Z",
-      "excerpt": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-91857a84d3a8",
-      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
-      "publishedAt": "2026-12-19T08:45:15.000Z",
-      "excerpt": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear…",
-      "tags": [
-        "Sustainability",
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-f56a12fa0ac4",
-      "title": "TOP 10 installations of 2026",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/top-10-installations-2026/",
-      "publishedAt": "2026-12-18T21:35:32.000Z",
-      "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-525580939660",
-      "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
-      "publishedAt": "2026-12-18T19:10:24.000Z",
-      "excerpt": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips.",
-      "tags": [
-        "Technology",
-        "Practice"
-      ]
-    },
-    {
-      "id": "designboom-354acd0083dd",
-      "title": "TOP 10 cars of 2026",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
-      "publishedAt": "2026-12-18T12:22:42.000Z",
-      "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the…",
-      "tags": [
-        "Technology"
       ]
     },
     {
