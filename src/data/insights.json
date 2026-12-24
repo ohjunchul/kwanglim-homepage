@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:15:25.889Z",
+  "generatedAt": "2026-12-24T00:04:13.812Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,212 @@
   ],
   "items": [
     {
+      "id": "dezeen-c339cfad65ef",
+      "title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "excerpt": "A rural British residence designed by London practice Tuckey Design Studio and built from earth dug from its site has been named House of the Year by the Royal Institute of…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-5169693f9aff",
+      "title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
+      "publishedAt": "2026-12-23T18:00:00.000Z",
+      "excerpt": "Damien Blumetti Architect has outfitted a Sarasota house with board-formed concrete and wooden screens, continuing a legacy of Florida residential architecture while updating…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-644e3438c34f",
+      "title": "Estrela Azul House / Siqueira + Azul Arquitetura",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "excerpt": "Immersed in the lush vegetation of the Costa Verde, Casa Estrela Azul emerges as an extension of the landscape. Conceived around the idea of complete integration into nature, the…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-d71ea4212c01",
+      "title": "CEFE Las Cometas Cultural and Sports Center / aRE - Arquitectura en Estudio + OPUS",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190717/cefe-las-cometas-cultural-and-sports-center-are-arquitectura-en-estudio-plus-opus",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "excerpt": "Las Cometas is one of Bogotá's CEFE (Centros de Felicidad, or \"Happiness Centers\"), part of a district program to develop cultural and recreational facilities and improve the…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-6a3d49831bb9",
+      "title": "House Without a Street / URBAstudios",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "excerpt": "An unexpected retreat, concealed by the city and revealed by a simple gate. In-Between House occupies the concealed interior of a traditional city block in Porto. With no direct…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-a5b3fa3bf549",
+      "title": "designboom listens: the festive soundtrack from our favorite holiday films",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
+      "publishedAt": "2026-12-23T11:22:45.000Z",
+      "excerpt": "the designboom team shares the christmas songs and movie soundtracks that bring back memories, inspire traditions, and make the festive season feel special.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-4749db5267e6",
+      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+      "publishedAt": "2026-12-23T11:07:34.000Z",
+      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "dezeen-3fd21149ee85",
+      "title": "Sebastian Ferrão celebrates structural timber in self-built London home",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "excerpt": "Architect and carpenter Sebastian Ferrão has constructed his own house on an infill site in London, exposing its cross-laminated timber structure to create warm-toned interiors.",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-44dca35ccb32",
+      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
+      "publishedAt": "2026-12-23T10:56:15.000Z",
+      "excerpt": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-314dc94b90e5",
+      "title": "Villa K / KIRYU ATELIER + T Architects Co.",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "excerpt": "This Architecture is located in a place where the nature of the forest and river. It was built adjacent to the existing building, which is an old Japanese traditional wooden…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-e00866e83ab6",
+      "title": "The 10 biggest architecture stories of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "excerpt": "As 2026 draws to a close, here's a recap of the year's biggest architecture stories, from the openings of major cultural buildings to Donald Trump's controversial architectural…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-676069aa5c41",
+      "title": "not a club for insiders: how hong kong design centre opens design to everyone",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
+      "publishedAt": "2026-12-23T09:30:24.000Z",
+      "excerpt": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-1c9d70d99d34",
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "excerpt": "Listening is growing in importance in the design world, says Begum Tomruk, industrial design director and creative director of audio brand Marantz.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-c9e02d98dc0d",
+      "title": "After Dark: Lighting Better Journeys from Street to Seat",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
+      "publishedAt": "2026-12-23T09:15:00.000Z",
+      "excerpt": "Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-e1f78d8d157a",
+      "title": "Rehabilitation of the Orea Forest Fire Lookout Tower, Guadalajara",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara",
+      "publishedAt": "2026-12-23T09:10:00.000Z",
+      "excerpt": "An architectural competition has been launched for the rehabilitation of the former Orea forest fire watchtower, located on the Cerro de San Cristóbal (Guadalajara) within the…",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-b6e14b452e30",
+      "title": "Build to Bond kit allows prisoners to make bamboo bicycle for their children's Christmas present",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/23/build-to-bond-bamboo-bicycle-club/",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "excerpt": "London initiative Bamboo Bicycle Club has designed Build to Bond, a kit of parts that enables prison inmates to handcraft a bike out of bamboo as a Christmas present for a child…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-ddf1fed52aaf",
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "publishedAt": "2026-12-23T07:25:40.000Z",
+      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
       "id": "designboom-4abf796f4f00",
       "title": "TOP 10 fashion design moments of 2026",
       "source": "designboom",
@@ -49,78 +255,6 @@
       "excerpt": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026.",
       "tags": [
         "Technology"
-      ]
-    },
-    {
-      "id": "designboom-ec2f20f71578",
-      "title": "pikachu and snorlax become oversized rugs celebrating 30 years of pokémon",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary/",
-      "publishedAt": "2026-12-22T20:43:06.000Z",
-      "excerpt": "japanese manufacturer miyoshi rug celebrates pokémon’s 30th anniversary with hand-tufted pikachu, ditto, poké ball and snorlax rugs.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-8990ffef9809",
-      "title": "Schorn Architects connects \"treehouses\" with suspended bridge above riverside pavilion in Iowa",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/22/schorn-architects-treehouses-river-camp-iowa/",
-      "publishedAt": "2026-12-22T18:00:00.000Z",
-      "excerpt": "Schorn Architects has balanced the requirements of business meetings with children's spaces by lofting treehouses above a riverside site for this retreat in central Iowa, USA…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-373586cb53d7",
-      "title": "Casa da Rocha / HPA Arquitetura e Investimentos",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos",
-      "publishedAt": "2026-12-22T17:00:00.000Z",
-      "excerpt": "The Rock House is much more than an architectural project; it is the materialization of a friendship story, a shared vision, and a deep respect for the landscape. This work stems…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-8d12598cdb1e",
-      "title": "Dique Lujan House / Pieza + IR arquitectura",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "excerpt": "The Dique Luján House is located on a floodplain characteristic of the amphibious territories of the Buenos Aires delta. The intervention is conceived as an elevated platform that…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-154fc0d39388",
-      "title": "inside pedro almodóvar’s cinematic kitchens: from design classics to domestic rituals",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture/",
-      "publishedAt": "2026-12-22T13:23:56.000Z",
-      "excerpt": "oscar-winning filmmaker pedro almodóvar transforms kitchens into spaces of desire and connection, where iconic furniture and everyday rituals shape the emotional world of his…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-527f161a9b07",
-      "title": "Warehouse 44 / Estúdio Central + Amma Ateliê",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190629/warehouse-44-estudio-central-plus-amma-atelie",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "excerpt": "Located in a predominantly residential neighborhood in the city of Campo Grande, Mato Grosso do Sul, Galpão 44 was born from the need to house the client's car collection. The…",
-      "tags": [
-        "Housing"
       ]
     },
     {
@@ -138,55 +272,6 @@
       ]
     },
     {
-      "id": "archdaily-19719c1911d0",
-      "title": "Newkid, Office with a Long Table / Sarah Reid",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "excerpt": "Designed by Toronto-based architect Sarah Reid and furniture maker Alan Delaney for newkid, an independent creative studio in Toronto, this 2,000-square-foot workplace explores…",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-994ad534b1de",
-      "title": "Kapsimalis Architects converts old tomato-processing factory into winery",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/",
-      "publishedAt": "2026-12-22T11:30:00.000Z",
-      "excerpt": "Architecture studio Kapsimalis Architects has converted an abandoned 20th-century tomato-processing factory into Santo 1911, a wine-tasting space, ageing cellar and cultural hub…",
-      "tags": [
-        "Sustainability",
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-4791b9cf57cf",
-      "title": "AAU Anastas explores the walking trails of Palestine at Design Doha",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "excerpt": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "designboom-ccabb8bc14ab",
-      "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners/",
-      "publishedAt": "2026-12-22T10:55:52.000Z",
-      "excerpt": "the architecture winners close our announcements of the inaugural designboom readers mark 2026.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
       "id": "rhino-fb99c712cede",
       "title": "Danio: Agent-Based Evacuation Simulation for Rhino and Grasshopper",
       "source": "McNeel · Rhino Blog",
@@ -197,92 +282,6 @@
       "tags": [
         "Rhino · Grasshopper",
         "Technology"
-      ]
-    },
-    {
-      "id": "archdaily-a0e65ea96379",
-      "title": "CCI Offices / Taller MRD + Oioioi",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/998830/cci-offices-taller-mrd-plus-oioioi",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "excerpt": "Immersed in an industrial plant dedicated to the production of cardboard. A pavilion was projected with the task of generating spaces for collaboration, design, meeting points…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-d92001d02ea9",
-      "title": "The top home extensions of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "excerpt": "Continuing our review of 2026, we've rounded up the 10 most interesting home extensions from the year.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-015ab0889f48",
-      "title": "sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/ressence-type-10-watch-monochromatic-oil-chamber/",
-      "publishedAt": "2026-12-22T09:30:12.000Z",
-      "excerpt": "four years in the making, ressence’s TYPE 10 DN combines 538 components, an oil-filled dial, and the brand’s in-house movement, the RW-04 self-winding calibre, inside an 82-gram…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "dezeen-a798c5dde335",
-      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
-      "publishedAt": "2026-12-22T09:00:00.000Z",
-      "excerpt": "Anupama Kundoo's latest exhibition showcases 35 years of eco-conscious architecture. In this interview, she says the best way to be sustainable is to trust your own instincts…",
-      "tags": [
-        "Sustainability",
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-5e20c1615ecc",
-      "title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
-      "publishedAt": "2026-12-22T07:30:00.000Z",
-      "excerpt": "By defining health as a state of physical, mental, and social well-being, rather than merely the absence of disease, the World Health Organization establishes an understanding of…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-032fda66a871",
-      "title": "photographs of gray, windowless data center facades across northern virginia examine AI’s physical footprint",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/photographs-gray-windowless-data-center-facades-northern-virginia-ai-physical-footprint-every-past-and-tomorrow-stephen-voss/",
-      "publishedAt": "2026-12-22T07:05:58.000Z",
-      "excerpt": "for three years, photographer stephen voss traced fence lines, forded streams, and pushed through underbrush in a corner of northern virginia that holds the largest concentration…",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "id": "dezeen-d5b53107e1e3",
-      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
-      "publishedAt": "2026-12-21T19:00:00.000Z",
-      "excerpt": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Celsius Ovens by Asko Among Swedish…",
-      "tags": [
-        "Housing"
       ]
     },
     {
