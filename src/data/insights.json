@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:04:13.812Z",
+  "generatedAt": "2026-12-24T23:59:43.085Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,176 @@
   ],
   "items": [
     {
+      "id": "designboom-6cda6180be9f",
+      "title": "TOP 10 public spaces of 2026",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
+      "publishedAt": "2026-12-24T21:35:27.000Z",
+      "excerpt": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-1d7c3483592d",
+      "title": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "excerpt": "Dado Castello Branco designed a São Paulo home with warm, natural materials like brick, marble and wood to foster a sense of togetherness.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-66dacfe10bf4",
+      "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "excerpt": "IBSP II is a residence built in Matanzas, facing the Pacific Ocean, on a slope of nearly 45° exposed to coastal wind, salinity, and solar radiation. Its form responds precisely to…",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-9419b0fd2f84",
+      "title": "Earth House / Gávea Arquitetos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "excerpt": "The project arises from the need to rebuild from the ashes of a house destroyed by fire. In reclaiming this memory, the new proposal carries a poetic yet technical dimension: an…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-4d3c23316acf",
+      "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
+      "publishedAt": "2026-12-24T11:35:50.000Z",
+      "excerpt": "the seoul-based artist recreates the familiar forms of bread, fruit and other foods in delicate textile compositions, examining how everyday acts of nourishment become carriers of…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-2f065feb93e5",
+      "title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "excerpt": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung…",
+      "tags": [
+        "Sustainability",
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-16476eefcfcd",
+      "title": "King’s Gate Caernarfon Castle / Buttress",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "excerpt": "Buttress has completed work on the three-year-long program of conservation and enhancement works at Caernarfon Castle for Cadw. The principal gatehouse, King's Gate, will now…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-e0db87a2d7dd",
+      "title": "The top 10 holiday homes and cabins of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "excerpt": "Dreaming of getting away from it all next year? For inspiration, here are 10 of the most popular holiday homes published on Dezeen in 2026.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-6b43ff5031c6",
+      "title": "Why Architects Keep Returning to Lime",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1017261/why-architects-keep-returning-to-lime",
+      "publishedAt": "2026-12-24T07:30:00.000Z",
+      "excerpt": "The history of the use of lime in the construction industry dates back thousands of years, spanning cultures and communities worldwide. In fact, around 4000 B.C., the ancient…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-89047d0f7ec0",
+      "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+      "publishedAt": "2026-12-24T07:15:07.000Z",
+      "excerpt": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-5f8e5832a06d",
+      "title": "Alaverdi Resort / Surgula Studio",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "excerpt": "Beside the historic Alaverdi Monastery in eastern Georgia, a 38-key independent resort translates the country's ecclesiastical and rock-cut heritage into a contemporary place of…",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-aed23501a79b",
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review",
+      "publishedAt": "2026-12-24T06:30:00.000Z",
+      "excerpt": "Architecture is increasingly shaped by the ways buildings negotiate their relationship with the public realm, whether through the transformation of existing urban infrastructure…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-26661170f4cc",
+      "title": "NoMad Singapore targets lifestyle travellers with art-filled interiors",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "excerpt": "The NoMad hotel chain has opened its first property in Singapore, featuring architecture by WOHA and interiors by Kevin Klein Design.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-9d9d1e7c7cf0",
+      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
+      "publishedAt": "2026-12-24T00:34:29.000Z",
+      "excerpt": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
       "id": "dezeen-c339cfad65ef",
       "title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
       "source": "Dezeen",
@@ -60,42 +230,6 @@
       "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
       "publishedAt": "2026-12-23T18:00:00.000Z",
       "excerpt": "Damien Blumetti Architect has outfitted a Sarasota house with board-formed concrete and wooden screens, continuing a legacy of Florida residential architecture while updating…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-644e3438c34f",
-      "title": "Estrela Azul House / Siqueira + Azul Arquitetura",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "excerpt": "Immersed in the lush vegetation of the Costa Verde, Casa Estrela Azul emerges as an extension of the landscape. Conceived around the idea of complete integration into nature, the…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-d71ea4212c01",
-      "title": "CEFE Las Cometas Cultural and Sports Center / aRE - Arquitectura en Estudio + OPUS",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190717/cefe-las-cometas-cultural-and-sports-center-are-arquitectura-en-estudio-plus-opus",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "excerpt": "Las Cometas is one of Bogotá's CEFE (Centros de Felicidad, or \"Happiness Centers\"), part of a district program to develop cultural and recreational facilities and improve the…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-6a3d49831bb9",
-      "title": "House Without a Street / URBAstudios",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "excerpt": "An unexpected retreat, concealed by the city and revealed by a simple gate. In-Between House occupies the concealed interior of a traditional city block in Porto. With no direct…",
       "tags": [
         "Housing"
       ]
@@ -125,139 +259,6 @@
       ]
     },
     {
-      "id": "dezeen-3fd21149ee85",
-      "title": "Sebastian Ferrão celebrates structural timber in self-built London home",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "excerpt": "Architect and carpenter Sebastian Ferrão has constructed his own house on an infill site in London, exposing its cross-laminated timber structure to create warm-toned interiors.",
-      "tags": [
-        "Sustainability",
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-44dca35ccb32",
-      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
-      "publishedAt": "2026-12-23T10:56:15.000Z",
-      "excerpt": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-314dc94b90e5",
-      "title": "Villa K / KIRYU ATELIER + T Architects Co.",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "excerpt": "This Architecture is located in a place where the nature of the forest and river. It was built adjacent to the existing building, which is an old Japanese traditional wooden…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "dezeen-e00866e83ab6",
-      "title": "The 10 biggest architecture stories of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "excerpt": "As 2026 draws to a close, here's a recap of the year's biggest architecture stories, from the openings of major cultural buildings to Donald Trump's controversial architectural…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-676069aa5c41",
-      "title": "not a club for insiders: how hong kong design centre opens design to everyone",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
-      "publishedAt": "2026-12-23T09:30:24.000Z",
-      "excerpt": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-1c9d70d99d34",
-      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
-      "publishedAt": "2026-12-23T09:30:00.000Z",
-      "excerpt": "Listening is growing in importance in the design world, says Begum Tomruk, industrial design director and creative director of audio brand Marantz.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-c9e02d98dc0d",
-      "title": "After Dark: Lighting Better Journeys from Street to Seat",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
-      "publishedAt": "2026-12-23T09:15:00.000Z",
-      "excerpt": "Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-e1f78d8d157a",
-      "title": "Rehabilitation of the Orea Forest Fire Lookout Tower, Guadalajara",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara",
-      "publishedAt": "2026-12-23T09:10:00.000Z",
-      "excerpt": "An architectural competition has been launched for the rehabilitation of the former Orea forest fire watchtower, located on the Cerro de San Cristóbal (Guadalajara) within the…",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-b6e14b452e30",
-      "title": "Build to Bond kit allows prisoners to make bamboo bicycle for their children's Christmas present",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/23/build-to-bond-bamboo-bicycle-club/",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "excerpt": "London initiative Bamboo Bicycle Club has designed Build to Bond, a kit of parts that enables prison inmates to handcraft a bike out of bamboo as a Christmas present for a child…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-ddf1fed52aaf",
-      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-      "publishedAt": "2026-12-23T07:25:40.000Z",
-      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-4abf796f4f00",
-      "title": "TOP 10 fashion design moments of 2026",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/top-10-fashion-design-moments-2026/",
-      "publishedAt": "2026-12-22T21:35:35.000Z",
-      "excerpt": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026.",
-      "tags": [
-        "Technology"
-      ]
-    },
-    {
       "id": "rhino-6e75c7271018",
       "title": "CUT, the international prize for AI films about architecture, opens to Rhino users worldwide",
       "source": "McNeel · Rhino Blog",
@@ -273,7 +274,7 @@
     },
     {
       "id": "rhino-fb99c712cede",
-      "title": "Danio: Agent-Based Evacuation Simulation for Rhino and Grasshopper",
+      "title": "Danio: Agent-based evacuation simulation for Rhino and Grasshopper",
       "source": "McNeel · Rhino Blog",
       "sourceUrl": "https://blog.rhino3d.com/feeds/posts/default",
       "url": "https://blog.rhino3d.com/2026/12/danio-agent-based-evacuation-simulation.html",
@@ -303,7 +304,7 @@
       "sourceUrl": "https://blog.rhino3d.com/feeds/posts/default",
       "url": "https://blog.rhino3d.com/2026/12/rhino-9-is-here.html",
       "publishedAt": "2026-12-17T16:23:17.965Z",
-      "excerpt": "Rhino 9 for Windows and Mac has been released. It is the result of a long work-in-progress phase in which many of you tested it, reported what was broken and told us what was…",
+      "excerpt": "Rhino 9 for Windows and Mac has been released. It is the result of a long work-in-progress phase in which many of you tested it, reported what was broken, and told us what was…",
       "tags": [
         "AI",
         "Rhino · Grasshopper"
