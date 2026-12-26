@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:47:51.165Z",
+  "generatedAt": "2026-12-26T23:28:39.961Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,153 @@
   ],
   "items": [
     {
+      "id": "designboom-24e6ccf38f2d",
+      "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+      "publishedAt": "2026-12-26T21:35:56.000Z",
+      "excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body.",
+      "tags": [
+        "Technology",
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-9aa06e9f9680",
+      "title": "5 Sólidos creates \"dynamic experience\" for house high in the hills above Medellín",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
+      "publishedAt": "2026-12-26T18:00:00.000Z",
+      "excerpt": "5 Sólidos has paired planes of concrete and glass to balance heaviness and lightness in this L-shaped house in Medellín.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-ccef1a66c3fc",
+      "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "excerpt": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-bb4ad611c597",
+      "title": "Calasanz Apartment / Iterare arquitectos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "excerpt": "At the heart of Albacete, a short walk from the Abelardo Sánchez park, this interior renovation occupies the first floor of a 1970s building. Its outline, shaped by the block it…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-de9d0fc24f76",
+      "title": "Maree House / Circle Studio Architects",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1034333/maree-house-circle-studio-architects",
+      "publishedAt": "2026-12-26T15:00:00.000Z",
+      "excerpt": "Maree House is a home for a local doctor and her family in Yarraville. The goal was to create characterful spaces with different zones and atmospheres, whilst maintaining flow…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-977ff2551e05",
+      "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "excerpt": "In the Lourdes neighborhood of Belo Horizonte, the Catarina Building stacks eleven distinct residences like staggered boxes. The constraints of a small, trapezoidal lot became the…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "designboom-d82dfbc8b7d3",
+      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
+      "publishedAt": "2026-12-26T11:50:46.000Z",
+      "excerpt": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "archdaily-e9d8515d8f97",
+      "title": "Casa Roca / PPAA",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1036822/casa-roca-ppaa",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "excerpt": "Casa Roca is located in Yosemite Lakes, a prime location offering exceptional natural surroundings and stunning views of the national park. This house was designed with the…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-9f6dc9e110c2",
+      "title": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "excerpt": "Edward McCann Architects has added a polycarbonate roof lantern on top of a garage to convert it into a light-filled artist's studio.",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-6094478d202d",
+      "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "excerpt": "The project completes Lille Løren Park, a mixed-use development in the former industrial zone of Løren in Oslo which is now being transformed into a vibrant residential…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-3b2340f86b2c",
+      "title": "The best hotels of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "excerpt": "The latest in our series of 2026 reviews looks at the most popular and striking hotels we published this year, from a hotel embedded into a Greek cliffside to rammed-earth villas…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-95e3d965e924",
+      "title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+      "publishedAt": "2026-12-26T06:00:00.000Z",
+      "excerpt": "A spiralling tower of books sits at the heart of Ang Mo Kio Library in Singapore, created by architecture studio Scott Brownrigg within a shopping mall's old cinema.",
+      "tags": [
+        "Sustainability",
+        "Practice"
+      ]
+    },
+    {
       "id": "designboom-3d88a1248f2c",
       "title": "TOP 10 chairs of 2026",
       "source": "designboom",
@@ -50,68 +197,6 @@
       "tags": [
         "Technology",
         "Sustainability"
-      ]
-    },
-    {
-      "id": "archdaily-384e33aa4d05",
-      "title": "Tupin House / BLOCO Arquitetos",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "excerpt": "Tupin House is located in a gated community in the Park Way Mansions Sector, about 20 km from downtown Brasília. Situated on a 2,100-square-meter lot, the residence was designed…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-1d48f46e2a9e",
-      "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "excerpt": "When this family commissioned us to renovate their home, they spoke to us about how they live rather than how many rooms they need. They told us how they coexist with their…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-5557fda4f6e5",
-      "title": "House in Galamares / atelier RUA",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
-      "publishedAt": "2026-12-25T13:00:00.000Z",
-      "excerpt": "About 30 minutes from Lisbon, with a privileged view of the Serra de Sintra, a project for a single-family dwelling of 420 m² is being developed, distributed across two floors…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-7b6743e50188",
-      "title": "Forest Edge House / Marc Thorpe Design",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "excerpt": "The Forest Edge house is the fifth solar-powered house built by Edifice Upstate in the West Catskills of New York State. The house is designed by award-winning architect and…",
-      "tags": [
-        "Sustainability",
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-b1637ddf3d19",
-      "title": "Farmhouse Transformation / Wenink Holtkamp Architecten",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "excerpt": "This typical dutch long-gabled farmhouse is located in a protected village and has cultural and historical value. For the renovation, we designed the farmhouse in such a way that…",
-      "tags": [
-        "Architecture"
       ]
     },
     {
@@ -127,27 +212,17 @@
       ]
     },
     {
-      "id": "archdaily-7a5c110db062",
-      "title": "Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1026205/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras",
-      "publishedAt": "2026-12-25T07:30:00.000Z",
-      "excerpt": "In 1975, Honduras was under a military regime that had been in power for over a decade, led at the time by General Juan Alberto Melgar Castro. During this period, Tegucigalpa…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-ddf1fed52aaf",
-      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "id": "designboom-5bf71d56e3fc",
+      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
       "source": "designboom",
       "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-      "publishedAt": "2026-12-25T07:25:40.000Z",
-      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of…",
+      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+      "publishedAt": "2026-12-25T07:25:09.000Z",
+      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber…",
       "tags": [
-        "Architecture"
+        "Sustainability",
+        "Housing",
+        "Practice"
       ]
     },
     {
@@ -175,18 +250,6 @@
       ]
     },
     {
-      "id": "designboom-6cda6180be9f",
-      "title": "TOP 10 public spaces of 2026",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
-      "publishedAt": "2026-12-24T21:35:27.000Z",
-      "excerpt": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
       "id": "dezeen-1d7c3483592d",
       "title": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
       "source": "Dezeen",
@@ -196,68 +259,6 @@
       "excerpt": "Dado Castello Branco designed a São Paulo home with warm, natural materials like brick, marble and wood to foster a sense of togetherness.",
       "tags": [
         "Housing"
-      ]
-    },
-    {
-      "id": "designboom-4d3c23316acf",
-      "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-      "publishedAt": "2026-12-24T11:35:50.000Z",
-      "excerpt": "the seoul-based artist recreates the familiar forms of bread, fruit and other foods in delicate textile compositions, examining how everyday acts of nourishment become carriers of…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-2f065feb93e5",
-      "title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "excerpt": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung…",
-      "tags": [
-        "Sustainability",
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-e0db87a2d7dd",
-      "title": "The top 10 holiday homes and cabins of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "excerpt": "Dreaming of getting away from it all next year? For inspiration, here are 10 of the most popular holiday homes published on Dezeen in 2026.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "dezeen-26661170f4cc",
-      "title": "NoMad Singapore targets lifestyle travellers with art-filled interiors",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
-      "publishedAt": "2026-12-24T06:00:00.000Z",
-      "excerpt": "The NoMad hotel chain has opened its first property in Singapore, featuring architecture by WOHA and interiors by Kevin Klein Design.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-c339cfad65ef",
-      "title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "excerpt": "A rural British residence designed by London practice Tuckey Design Studio and built from earth dug from its site has been named House of the Year by the Royal Institute of…",
-      "tags": [
-        "Housing",
-        "Practice"
       ]
     },
     {
