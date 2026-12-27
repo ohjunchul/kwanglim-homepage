@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:28:39.961Z",
+  "generatedAt": "2026-12-27T23:36:09.702Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,141 @@
   ],
   "items": [
     {
+      "id": "designboom-399bf0738b19",
+      "title": "architecture that asks us to bow: designing for ritual and restraint",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+      "publishedAt": "2026-12-27T21:35:53.000Z",
+      "excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-4a140257a642",
+      "title": "Rost House / Cedrus Studio",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "excerpt": "Rising quietly from the foothills of the Alborz Mountains, Rost House transforms a view-constrained suburban plot into an inward-looking sanctuary by turning the sky into its…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-26f19122f1af",
+      "title": "Aleph House / Estudio Galera",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "excerpt": "Aleph House is situated on a plot of land at the entrance to the golf course in Cariló. This lot is the first in a block bordering the course. The irregularly shaped plot is…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-fe5654f58937",
+      "title": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos",
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "excerpt": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-a3de5e64cc31",
+      "title": "Itaara da Serra Houses / Pablo Patriota Arquitetos Associados",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados",
+      "publishedAt": "2026-12-27T13:00:00.000Z",
+      "excerpt": "The starting point for Itaara da Serra was a request from a friend to visit a piece of land in Serra Negra, a rural area of Bezerros - PE. The lot had been abandoned for years…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-4c30cccc5d4c",
+      "title": "Wass House / Studio MM Architect",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "excerpt": "Set in a sloping meadow surrounded by dense forest in Accord, New York, Wass House is a modern renovation that transforms an existing gabled house into a multi-volume home with a…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "dezeen-626654abd754",
+      "title": "Glass bricks filter daylight into London house extension by THISS Studio",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "excerpt": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and…",
+      "tags": [
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "archdaily-7ae69a6011c7",
+      "title": "Cohouse BoGard / Groep 3",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "excerpt": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-89b463ee009c",
+      "title": "The top 10 Chinese buildings of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "excerpt": "China editor Christina Yao selects the best Chinese architecture projects of 2026.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-6b11ef0c525c",
+      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+      "publishedAt": "2026-12-27T07:15:02.000Z",
+      "excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional…",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "dezeen-82a2604f3b32",
+      "title": "Weetap bank card clips together to make spending a shared experience",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "excerpt": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money…",
+      "tags": [
+        "Practice"
+      ]
+    },
+    {
       "id": "designboom-24e6ccf38f2d",
       "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
       "source": "designboom",
@@ -65,55 +200,6 @@
       ]
     },
     {
-      "id": "archdaily-ccef1a66c3fc",
-      "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
-      "publishedAt": "2026-12-26T17:00:00.000Z",
-      "excerpt": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-bb4ad611c597",
-      "title": "Calasanz Apartment / Iterare arquitectos",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "excerpt": "At the heart of Albacete, a short walk from the Abelardo Sánchez park, this interior renovation occupies the first floor of a 1970s building. Its outline, shaped by the block it…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-de9d0fc24f76",
-      "title": "Maree House / Circle Studio Architects",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1034333/maree-house-circle-studio-architects",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "excerpt": "Maree House is a home for a local doctor and her family in Yarraville. The goal was to create characterful spaces with different zones and atmospheres, whilst maintaining flow…",
-      "tags": [
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-977ff2551e05",
-      "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "excerpt": "In the Lourdes neighborhood of Belo Horizonte, the Catarina Building stacks eleven distinct residences like staggered boxes. The constraints of a small, trapezoidal lot became the…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
       "id": "designboom-d82dfbc8b7d3",
       "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
       "source": "designboom",
@@ -123,18 +209,6 @@
       "excerpt": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.",
       "tags": [
         "Sustainability"
-      ]
-    },
-    {
-      "id": "archdaily-e9d8515d8f97",
-      "title": "Casa Roca / PPAA",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1036822/casa-roca-ppaa",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "excerpt": "Casa Roca is located in Yosemite Lakes, a prime location offering exceptional natural surroundings and stunning views of the national park. This house was designed with the…",
-      "tags": [
-        "Housing"
       ]
     },
     {
@@ -150,18 +224,6 @@
       ]
     },
     {
-      "id": "archdaily-6094478d202d",
-      "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "excerpt": "The project completes Lille Løren Park, a mixed-use development in the former industrial zone of Løren in Oslo which is now being transformed into a vibrant residential…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
       "id": "dezeen-3b2340f86b2c",
       "title": "The best hotels of 2026",
       "source": "Dezeen",
@@ -171,19 +233,6 @@
       "excerpt": "The latest in our series of 2026 reviews looks at the most popular and striking hotels we published this year, from a hotel embedded into a Greek cliffside to rammed-earth villas…",
       "tags": [
         "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-95e3d965e924",
-      "title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
-      "publishedAt": "2026-12-26T06:00:00.000Z",
-      "excerpt": "A spiralling tower of books sits at the heart of Ang Mo Kio Library in Singapore, created by architecture studio Scott Brownrigg within a shopping mall's old cinema.",
-      "tags": [
-        "Sustainability",
-        "Practice"
       ]
     },
     {
@@ -209,56 +258,6 @@
       "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
       "tags": [
         "Sustainability"
-      ]
-    },
-    {
-      "id": "designboom-5bf71d56e3fc",
-      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-      "publishedAt": "2026-12-25T07:25:09.000Z",
-      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber…",
-      "tags": [
-        "Sustainability",
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "designboom-c7a418ec8352",
-      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
-      "publishedAt": "2026-12-25T07:05:31.000Z",
-      "excerpt": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-61c8e5ccbf61",
-      "title": "Merry Christmas from Dezeen!",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "excerpt": "Merry Christmas! Dezeen will be back tomorrow with our usual coverage tomorrow – in the meantime, read our Review of 2026.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "dezeen-1d7c3483592d",
-      "title": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "excerpt": "Dado Castello Branco designed a São Paulo home with warm, natural materials like brick, marble and wood to foster a sense of togetherness.",
-      "tags": [
-        "Housing"
       ]
     },
     {
