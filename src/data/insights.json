@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:36:09.702Z",
+  "generatedAt": "2026-12-29T02:51:17.140Z",
   "notice": "제목·발행일·매체명·짧은 발췌·원문 링크만 공개 피드에서 수집합니다. 기사 전문은 저장하거나 복제하지 않습니다.",
   "sources": [
     {
@@ -40,6 +40,179 @@
   ],
   "items": [
     {
+      "id": "designboom-34ea83c3160d",
+      "title": "TOP 10 chapter stories of 2026",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
+      "publishedAt": "2026-12-28T21:35:38.000Z",
+      "excerpt": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living.",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-c21d957341de",
+      "title": "Rodes Urban Technological Park / Ramón Esteve Estudio",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1191043/rodes-urban-technological-park-ramon-esteve-estudio",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "excerpt": "A century of industrial history - In the heart of Alcoy, a city whose identity has been forged through centuries of industrial activity, the former Rodes foundry remains a…",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "dezeen-dba90642c01a",
+      "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "excerpt": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\".",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-fbf471bf931a",
+      "title": "Block House / mf+arquitetos",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
+      "publishedAt": "2026-12-28T17:00:00.000Z",
+      "excerpt": "The Block House is conceived as a composition of three clearly defined volumes, each distinguished by both its materiality and the functions it accommodates. Concrete, stone, and…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-a03137c02bfb",
+      "title": "Colibrí Naturalistic Garden / Gladiola Estudio de Paisaje",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1191015/colibri-naturalistic-garden-gladiola-estudio-de-paisaje",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "excerpt": "Nature can thrive in the most unexpected places. In Santa Catarina, Nuevo León, Mexico, a median strip containing a storm water channel was transformed into an urban ecosystem…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-b846a12c0215",
+      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
+      "publishedAt": "2026-12-28T14:16:13.000Z",
+      "excerpt": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "archdaily-a44cd9dd85d4",
+      "title": "Coleja House / António Cruz Lopes",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190734/coleja-house-antonio-cruz-lopes",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "excerpt": "We embarked on a rehabilitation project in the remote village of Coleja, nestled in the heart of the Douro Wine Region. Thisunique place, accessible only by a winding road that…",
+      "tags": [
+        "Sustainability",
+        "Housing"
+      ]
+    },
+    {
+      "id": "archdaily-84200ffc5d5d",
+      "title": "Highbank Residence / Bohlin Cywinski Jackson",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "excerpt": "The site for this project is on a bluff above a large, clear lake in northern Iowa, a place that has special significance for our clients and their family. Childhood memories of…",
+      "tags": [
+        "Housing"
+      ]
+    },
+    {
+      "id": "dezeen-a32bbd3728fc",
+      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "excerpt": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters that nod to its…",
+      "tags": [
+        "Sustainability",
+        "Housing",
+        "Practice"
+      ]
+    },
+    {
+      "id": "designboom-629b1f01fc5c",
+      "title": "matt proctor builds electric guitars that look like they grew out of wood",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
+      "publishedAt": "2026-12-28T10:15:59.000Z",
+      "excerpt": "drawing on a background in metal sculpture, the portland-based maker approaches instrument-making as an open-ended creative process.",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "archdaily-9c61e45c1325",
+      "title": "Stalk Tree-hugger Bar / RAD+ar (Research Artistic Design + architecture)",
+      "source": "ArchDaily",
+      "sourceUrl": "https://www.archdaily.com/rss",
+      "url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "excerpt": "Stalk, the Tree Hugger is a project comprising five 30-meter-tall existing trees in the heart of Jakarta's busiest business district, being wrapped and clothed into a canvas of…",
+      "tags": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "dezeen-ea19452d12e5",
+      "title": "The top 10 UK architecture projects of 2026",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/28/top-uk-architecture-projects-2026-review/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "excerpt": "We round up the best buildings completed in the UK in 2026, from a pyramidal boathouse in Scotland to a brick pavilion containing public toilets in London.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "designboom-4f1571f9a8be",
+      "title": "rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO",
+      "source": "designboom",
+      "sourceUrl": "https://www.designboom.com/feed/",
+      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
+      "publishedAt": "2026-12-28T07:05:25.000Z",
+      "excerpt": "ARCHSTUDIO adapts a disused red-brick agricultural machinery factory in chengdu into the shu brocade culture museum, using a lifted brick gable facade, perforated terracotta…",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "dezeen-4c110acfc1b6",
+      "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+      "source": "Dezeen",
+      "sourceUrl": "https://www.dezeen.com/feed/",
+      "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "excerpt": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid…",
+      "tags": [
+        "AI",
+        "Technology",
+        "Practice"
+      ]
+    },
+    {
       "id": "designboom-399bf0738b19",
       "title": "architecture that asks us to bow: designing for ritual and restraint",
       "source": "designboom",
@@ -49,68 +222,6 @@
       "excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence.",
       "tags": [
         "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-4a140257a642",
-      "title": "Rost House / Cedrus Studio",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "excerpt": "Rising quietly from the foothills of the Alborz Mountains, Rost House transforms a view-constrained suburban plot into an inward-looking sanctuary by turning the sky into its…",
-      "tags": [
-        "Housing",
-        "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-26f19122f1af",
-      "title": "Aleph House / Estudio Galera",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "excerpt": "Aleph House is situated on a plot of land at the entrance to the golf course in Cariló. This lot is the first in a block bordering the course. The irregularly shaped plot is…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-fe5654f58937",
-      "title": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos",
-      "publishedAt": "2026-12-27T15:00:00.000Z",
-      "excerpt": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "archdaily-a3de5e64cc31",
-      "title": "Itaara da Serra Houses / Pablo Patriota Arquitetos Associados",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados",
-      "publishedAt": "2026-12-27T13:00:00.000Z",
-      "excerpt": "The starting point for Itaara da Serra was a request from a friend to visit a piece of land in Serra Negra, a rural area of Bezerros - PE. The lot had been abandoned for years…",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "archdaily-4c30cccc5d4c",
-      "title": "Wass House / Studio MM Architect",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
-      "publishedAt": "2026-12-27T11:00:00.000Z",
-      "excerpt": "Set in a sloping meadow surrounded by dense forest in Accord, New York, Wass House is a modern renovation that transforms an existing gabled house into a multi-volume home with a…",
-      "tags": [
-        "Housing",
-        "Practice"
       ]
     },
     {
@@ -124,18 +235,6 @@
       "tags": [
         "Housing",
         "Practice"
-      ]
-    },
-    {
-      "id": "archdaily-7ae69a6011c7",
-      "title": "Cohouse BoGard / Groep 3",
-      "source": "ArchDaily",
-      "sourceUrl": "https://www.archdaily.com/rss",
-      "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
-      "publishedAt": "2026-12-27T10:00:00.000Z",
-      "excerpt": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open…",
-      "tags": [
-        "Architecture"
       ]
     },
     {
@@ -158,104 +257,6 @@
       "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
       "publishedAt": "2026-12-27T07:15:02.000Z",
       "excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional…",
-      "tags": [
-        "Sustainability"
-      ]
-    },
-    {
-      "id": "dezeen-82a2604f3b32",
-      "title": "Weetap bank card clips together to make spending a shared experience",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
-      "publishedAt": "2026-12-27T06:00:00.000Z",
-      "excerpt": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money…",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "designboom-24e6ccf38f2d",
-      "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-      "publishedAt": "2026-12-26T21:35:56.000Z",
-      "excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body.",
-      "tags": [
-        "Technology",
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-9aa06e9f9680",
-      "title": "5 Sólidos creates \"dynamic experience\" for house high in the hills above Medellín",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "excerpt": "5 Sólidos has paired planes of concrete and glass to balance heaviness and lightness in this L-shaped house in Medellín.",
-      "tags": [
-        "Housing"
-      ]
-    },
-    {
-      "id": "designboom-d82dfbc8b7d3",
-      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-      "publishedAt": "2026-12-26T11:50:46.000Z",
-      "excerpt": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.",
-      "tags": [
-        "Sustainability"
-      ]
-    },
-    {
-      "id": "dezeen-9f6dc9e110c2",
-      "title": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "excerpt": "Edward McCann Architects has added a polycarbonate roof lantern on top of a garage to convert it into a light-filled artist's studio.",
-      "tags": [
-        "Practice"
-      ]
-    },
-    {
-      "id": "dezeen-3b2340f86b2c",
-      "title": "The best hotels of 2026",
-      "source": "Dezeen",
-      "sourceUrl": "https://www.dezeen.com/feed/",
-      "url": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "excerpt": "The latest in our series of 2026 reviews looks at the most popular and striking hotels we published this year, from a hotel embedded into a Greek cliffside to rammed-earth villas…",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "designboom-3d88a1248f2c",
-      "title": "TOP 10 chairs of 2026",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/design/top-10-chairs-2026/",
-      "publishedAt": "2026-12-25T21:35:12.000Z",
-      "excerpt": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.",
-      "tags": [
-        "Technology",
-        "Sustainability"
-      ]
-    },
-    {
-      "id": "designboom-4749db5267e6",
-      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
-      "source": "designboom",
-      "sourceUrl": "https://www.designboom.com/feed/",
-      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-      "publishedAt": "2026-12-25T09:07:34.000Z",
-      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
       "tags": [
         "Sustainability"
       ]
